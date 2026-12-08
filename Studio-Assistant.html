@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fern Studio | Local assistant demo</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#edf3ef;color:#143538;font:17px/1.5 system-ui}main{max-width:680px;margin:6vh auto;padding:26px}small{color:#41645d}h1{font:42px Georgia;margin:12px 0}article{background:white;border-radius:20px;padding:22px;margin:24px 0;box-shadow:0 6px 24px #1233}p{white-space:pre-wrap;overflow-wrap:anywhere;padding:12px 16px;background:#eff4f1;border-radius:15px;max-width:90%}.me{background:#145e57;color:white;margin-left:auto}input,button,textarea{font:inherit;border:1px solid #90aca2;border-radius:12px;padding:10px;max-width:100%}button{background:white;color:#145e57;cursor:pointer;margin:3px}form{display:flex;gap:6px;margin:16px 0}input{flex:1;min-width:0}form button{background:#145e57;color:white}textarea{width:100%;height:130px}</style>
+<main><small>FERN STUDIO &nbsp; / &nbsp; FICTIONAL BUSINESS</small><h1>Plan a portrait session</h1>Ask about prices, hours or booking. Try a refund question to see the handoff.
+<article><div id="chat" role="log"><p>Hi! What would you like to know about a studio portrait?</p></div>
+<div id="examples"><button>How much?</button><button>Weekend hours?</button><button>Book a session</button><button>Can I get a refund?</button></div>
+<form><input aria-label="Message" maxlength="400" placeholder="Ask in English" required><button>Send</button></form>
+<section hidden><b>Draft for the studio</b><textarea aria-label="Draft" readonly></textarea><small>Copy this draft to share it. Nothing has been sent.</small></section></article>
+<button onclick="location.reload()">Start over</button> <small>Offline demo · Use fictional details only.</small>
+<details><summary>How it works</summary>A small local text classifier compares your words with three sets of examples using cosine similarity. Answers come from a fixed studio FAQ. It cannot check availability, reserve appointments or send messages. Refreshing clears the conversation.</details></main>
+<script>
+const faq=[
+ ['price prices cost costs pricing rate rates fee fees much expensive charge package packages','A 30-minute portrait session costs $85 and includes three edited photos.'],
+ ['hours open opening close closed schedule weekend weekends saturday sunday weekdays','The studio opens Tuesday through Saturday, 10 am to 6 pm. It closes on Sundays and Mondays.'],
+ ['book booking reserve reservation appointment appointments availability available','What day and time would you prefer? I can prepare a request for the studio.']
+];
+function words(s){return [...new Set((s.toLowerCase().match(/[a-z]+/g)||[]).filter(w=>!'a an the i my do you can how what are is to on for please'.split(' ').includes(w)))]}
+function classify(s){
+ if(/refund|cancel|complaint|discount|reschedule|wedding|deposit|payment|passport|delivery|location|address/i.test(s))return -1;
+ const q=words(s),scores=faq.map(([v])=>{let t=words(v);return q.filter(x=>t.includes(x)).length/Math.sqrt(Math.max(1,q.length)*t.length)});
+ const matches=scores.map((x,i)=>x>=0.105?i:-1).filter(i=>i>=0);
+ return matches.length===1?matches[0]:-1
+}
+let pending=false;
+function reply(s){
+ if(pending){pending=false;return ['Your request is ready to copy. The studio still needs to confirm availability.', 'Portrait enquiry. Preferred time: '+s+'\nPlease confirm whether this time is available.']}
+ let i=classify(s);pending=i===2;
+ return i<0?['I cannot confirm that from the studio FAQ. Here is a question you can pass to the team.',s]:[faq[i][1],'']
+}
+const $=s=>document.querySelector(s);
+function send(s){if(!s.trim())return;let [answer,draft]=reply(s.trim());for(let [msg,cls] of [[s,'me'],[answer,'']]){let p=document.createElement('p');p.className=cls;p.textContent=msg;$('#chat').append(p)}$('section').hidden=!draft;$('textarea').value=draft;$('input').value='';$('#examples').hidden=pending;$('input').focus()}
+$('form').onsubmit=e=>{e.preventDefault();send($('input').value)};
+$('#examples').onclick=e=>{if(e.target.tagName==='BUTTON')send(e.target.textContent)};
+</script></html>
