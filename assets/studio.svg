@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" fill="none">
+<defs>
+ <radialGradient id="a"><stop stop-color="#644ccd" stop-opacity=".57"/><stop offset="1" stop-color="#644ccd" stop-opacity=".08"/></radialGradient>
+ <linearGradient id="face" x2="1" y2="1"><stop stop-color="#644ccd"/><stop offset="1" stop-color="#161b21"/></linearGradient>
+ <linearGradient id="edge" x2=".82" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#b5a0ff"/><stop offset="1" stop-color="#644ccd"/></linearGradient>
+ <linearGradient id="accent" x1=".2" y1="0" x2=".55" y2="1"><stop stop-color="#b5a0ff"/><stop offset="1" stop-color="#644ccd"/></linearGradient>
+ <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r=".84" fill="#b5a0ff" opacity=".21"/></pattern>
+</defs>
+<path fill="#101519" d="M0 0h400v210H0z"/><path fill="url(#a)" d="M0 0h400v210H0z"/><path fill="url(#grid)" d="M0 0h400v210H0z"/>
+<g opacity=".28" stroke="#b5a0ff" stroke-width="1.2"><path d="M-4 86h57l24 24h61m266 4h-58l-30-30h-68M46 156h18l24-24h61m136-61h24l21-21h32" stroke-dasharray="3 4"/></g>
+<g fill="#b5a0ff"><circle cx="77" cy="110" r="2"/><circle cx="346" cy="114" r="2"/><circle cx="328" cy="162" r="1.4"/><circle cx="64" cy="156" r="1.6"/><circle cx="88" cy="47" r="1.5"/></g>
+<g transform="rotate(9 221 98)"><path d="M178 57h90q22 0 22 22v42q0 21-22 21h-2v22l-29-22h-59q-22 0-22-21V79q0-22 22-22Z" stroke="url(#edge)" stroke-width="1.5" fill="url(#face)"/><path d="M209 88h60m-60 17h45" stroke="#bfaeff" stroke-width="5" stroke-linecap="round"/></g>
+<g transform="rotate(-9 174 103)"><path d="M127 54h85q22 0 22 22v43q0 22-22 22h-55l-31 22v-22q-21 0-21-22V76q0-22 22-22Z" stroke="url(#edge)" stroke-width="1.7" fill="url(#accent)"/><g fill="#fff"><circle cx="140" cy="99" r="7"/><circle cx="170" cy="99" r="7"/><circle cx="200" cy="99" r="7"/></g></g>
+<path d="M264 22q3 19 19 22-16 3-19 21-3-18-19-21 16-3 19-22Z" fill="#e1d9ff"/>
+</svg>

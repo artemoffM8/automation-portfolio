@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" fill="none">
+<defs>
+ <radialGradient id="a"><stop stop-color="#8534a9" stop-opacity=".57"/><stop offset="1" stop-color="#8534a9" stop-opacity=".08"/></radialGradient>
+ <linearGradient id="face" x2="1" y2="1"><stop stop-color="#8534a9"/><stop offset="1" stop-color="#161b21"/></linearGradient>
+ <linearGradient id="edge" x2=".82" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#f486e7"/><stop offset="1" stop-color="#8534a9"/></linearGradient>
+ <linearGradient id="accent" x1=".2" y1="0" x2=".55" y2="1"><stop stop-color="#f486e7"/><stop offset="1" stop-color="#8534a9"/></linearGradient>
+ <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r=".84" fill="#f486e7" opacity=".21"/></pattern>
+</defs>
+<path fill="#101519" d="M0 0h400v210H0z"/><path fill="url(#a)" d="M0 0h400v210H0z"/><path fill="url(#grid)" d="M0 0h400v210H0z"/>
+<g opacity=".28" stroke="#f486e7" stroke-width="1.2"><path d="M-4 86h57l24 24h61m266 4h-58l-30-30h-68M46 156h18l24-24h61m136-61h24l21-21h32" stroke-dasharray="3 4"/></g>
+<g fill="#f486e7"><circle cx="77" cy="110" r="2"/><circle cx="346" cy="114" r="2"/><circle cx="328" cy="162" r="1.4"/><circle cx="64" cy="156" r="1.6"/><circle cx="88" cy="47" r="1.5"/></g>
+<g transform="rotate(-7 199 108)"><rect x="117" y="49" width="175" height="121" rx="17" fill="url(#face)" stroke="url(#edge)" stroke-width="1.6"/>
+<path d="M138 72h131m-131 23h131m-131 23h131m-131 23h131" stroke="#efa3ff" opacity=".15"/><rect x="140" y="125" width="16" height="21" fill="url(#accent)" rx="4"/><rect x="168" y="102" width="16" height="44" fill="url(#accent)" rx="4"/><rect x="196" y="114" width="16" height="32" fill="url(#accent)" rx="4"/><rect x="224" y="88" width="16" height="58" fill="url(#accent)" rx="4"/><rect x="252" y="69" width="16" height="77" fill="url(#accent)" rx="4"/>
+<path d="m138 106 40-30 27 12 53-51m-16-1h17v18" stroke="#ffe0ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+<circle cx="269" cy="139" r="28" fill="url(#accent)" stroke="#ffdcfc" stroke-width="1.4"/><path d="M264 155v-30h10a8 8 0 0 1 0 16h-16m0 7h15" stroke="#fff" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

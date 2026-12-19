@@ -1,13 +1,20 @@
-# Python automation for everyday business tasks
+# artemoffM8 · Python automation
 
-[View the interactive portfolio](https://artemoffm8.github.io/automation-portfolio/) · [Read the three-page PDF](Automation-Samples.pdf)
+[View the portfolio in English](https://artemoffm8.github.io/automation-portfolio/?lang=en) · [Открыть на русском](https://artemoffm8.github.io/automation-portfolio/?lang=ru) · [Three sample projects in PDF](Automation-Samples.pdf)
 
-I take on small projects involving Excel cleanup, PDF extraction and customer enquiries. These examples use fictional data.
+Six interactive examples with fictional data. Each runs in your browser. The examples demonstrate individual steps in an automation workflow. They do not connect to live business accounts.
 
-| Sample | What to check |
+| Demo | Try it |
 | --- | --- |
-| [Directory workbook](directory.xlsx) | Compare duplicate and conflicting phone numbers on the Review tab. |
-| [Invoice workbook](invoices.xlsx) | Trace a $5 discrepancy to its line item. This demo reads one text PDF layout. |
-| [Studio assistant](https://artemoffm8.github.io/automation-portfolio/Studio-Assistant.html) | Ask for a booking or refund. The assistant prepares a draft locally. |
+| [Excel data cleanup](https://artemoffm8.github.io/automation-portfolio/?lang=en#demo-excel) | Change the second Oak Studio phone number and watch the duplicate become a conflict. [Sample workbook](directory.xlsx) |
+| [Telegram booking flow](https://artemoffm8.github.io/automation-portfolio/?lang=en#demo-telegram) | Confirm an appointment request, replay the event and check that only one row appears. |
+| [Invoice check](https://artemoffm8.github.io/automation-portfolio/?lang=en#demo-invoice) | Review the $5 discrepancy in a pre-extracted sample invoice. [Sample workbook](invoices.xlsx) |
+| [Wildberries ad reports](https://artemoffm8.github.io/automation-portfolio/?lang=en#demo-wb) | Compare two sample exports, download the mismatches and correct the two rows. |
+| [Form to CRM](https://artemoffm8.github.io/automation-portfolio/?lang=en#demo-crm) | Validate JSON locally, replay an event or try a malformed email. |
+| [Studio assistant](https://artemoffm8.github.io/automation-portfolio/?lang=en#demo-studio) | Ask about pricing and try a refund question to see the handoff. |
 
-For a quote, describe the input, volume and desired output on the platform where we met. For public questions, open a GitHub issue without confidential information or attachments.
+The portfolio uses plain HTML, CSS and JavaScript. No build step or API key is required. The site remembers your preferred language locally. Each demo clears its state on close. The original [standalone assistant](Studio-Assistant.html) is still available.
+
+For an estimate, share the input format, approximate volume and desired output on the platform where we met. For public questions, open a GitHub issue. Keep personal details, files and credentials private.
+
+Manrope is bundled under the [SIL Open Font License](assets/OFL.txt).

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" fill="none">
+<defs>
+ <radialGradient id="a"><stop stop-color="#195cb3" stop-opacity=".57"/><stop offset="1" stop-color="#195cb3" stop-opacity=".08"/></radialGradient>
+ <linearGradient id="face" x2="1" y2="1"><stop stop-color="#195cb3"/><stop offset="1" stop-color="#161b21"/></linearGradient>
+ <linearGradient id="edge" x2=".82" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#54c7ff"/><stop offset="1" stop-color="#195cb3"/></linearGradient>
+ <linearGradient id="accent" x1=".2" y1="0" x2=".55" y2="1"><stop stop-color="#54c7ff"/><stop offset="1" stop-color="#195cb3"/></linearGradient>
+ <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r=".84" fill="#54c7ff" opacity=".21"/></pattern>
+</defs>
+<path fill="#101519" d="M0 0h400v210H0z"/><path fill="url(#a)" d="M0 0h400v210H0z"/><path fill="url(#grid)" d="M0 0h400v210H0z"/>
+<g opacity=".28" stroke="#54c7ff" stroke-width="1.2"><path d="M-4 86h57l24 24h61m266 4h-58l-30-30h-68M46 156h18l24-24h61m136-61h24l21-21h32" stroke-dasharray="3 4"/></g>
+<g fill="#54c7ff"><circle cx="77" cy="110" r="2"/><circle cx="346" cy="114" r="2"/><circle cx="328" cy="162" r="1.4"/><circle cx="64" cy="156" r="1.6"/><circle cx="88" cy="47" r="1.5"/></g>
+<g transform="rotate(8 210 106)"><rect x="171" y="41" width="120" height="83" rx="17" fill="url(#face)" stroke="url(#edge)" stroke-width="1.4"/><path d="M207 63h58m-58 15h41" stroke="#83d8ff" stroke-width="5" stroke-linecap="round" opacity=".75"/></g>
+<g transform="translate(173 103) rotate(-8)">
+ <circle cx="2" cy="5" r="62" fill="#0c4778" stroke="#368ad4"/>
+ <circle r="62" fill="url(#accent)" stroke="url(#edge)" stroke-width="1.8"/>
+ <circle r="56" stroke="white" opacity=".19"/>
+ <path d="M-39-5 33-29Q43-32 39-21L24 33Q22 40 14 35L-8 16Q-13 13-7 8L22-15Q22-17 19-16L-17 6Q-21 8-27 5L-40 0Q-46-2-39-5Z" fill="#f3fcff"/>
+</g>
+<g transform="rotate(-7 266 137)"><path d="M239 117h43q15 0 15 15v14q0 15-15 15h-2v12l-17-12h-24q-15 0-15-15v-14q0-15 15-15Z" fill="#112d4f" stroke="#8cccfa" stroke-width="1.5"/><g fill="#98deff"><circle cx="247" cy="139" r="3.7"/><circle cx="261" cy="139" r="3.7"/><circle cx="275" cy="139" r="3.7"/></g></g>
+</svg>

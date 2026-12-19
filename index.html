@@ -1,18 +1,108 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Excel, PDF and Python automation · artemoffM8</title>
-<meta name="description" content="Inspect sample workbooks, test a studio assistant and discuss a small automation project.">
-<style>
-*{box-sizing:border-box}body{margin:auto;max-width:1060px;padding:0 6%;background:#faf9f4;color:#163737;font:17px/1.6 system-ui}nav,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:24px 0;flex-wrap:wrap}nav,article,footer{border-bottom:1px solid #bacac2}a{color:#006452;text-underline-offset:4px}a:hover{color:#923900}header{padding:52px 0 42px}h1,h2{font:normal clamp(40px,6vw,72px)/1.07 Georgia;letter-spacing:-.03em;margin:16px 0}h2{font-size:clamp(29px,4vw,40px)}p{max-width:650px}small,b{font:700 13px/1.5 monospace;letter-spacing:.07em;color:#006452}.btn{display:inline-block;padding:11px 18px;background:#075747;color:white;border-radius:6px;text-decoration:none}.btn:hover{background:#153737;color:white}article{display:grid;grid-template-columns:1fr 1fr;gap:6%;padding:38px 0;align-items:center}figure{margin:0;padding:24px;background:#e4efe9;border-radius:10px}table{width:100%;border-collapse:collapse;font:15px/1.45 system-ui}td,th{text-align:left;padding:12px 4px;border-bottom:1px solid #afc8ba}td:last-child,th:last-child{text-align:right}mark{background:#ffe3a7;padding:2px 6px}blockquote{margin:10px 0;padding:12px;background:white;border-radius:12px}blockquote:first-child{margin-left:20%;background:#075747;color:white}aside{padding:48px 0} @media(max-width:720px){article{grid-template-columns:1fr;gap:24px}figure{padding:16px}header{padding:30px 0 12px}}
-</style>
-<nav><strong>artemoffM8</strong><a href="Automation-Samples.pdf">Download portfolio (PDF)</a></nav>
-<main><header><small>PYTHON · EXCEL · AUTOMATION</small><h1>Less manual work.<br>Numbers you can check.</h1><p>I turn messy directories and invoices into spreadsheets you can trace back to the source. I also build small assistants for routine customer questions.</p><a class="btn" href="#contact">Discuss a project</a></header>
-<small>THREE DEMOS WITH FICTIONAL DATA</small>
-<article><div><small>01 / DIRECTORY CLEANUP</small><h2>Which phone number is right?</h2><p>Two listings share a company name and city. The script catches formatting differences and flags conflicting numbers for review. Each row points back to the original listing.</p><a href="directory.xlsx">Download directory (.xlsx)</a></div>
-<figure><table><tr><th>Oak Studio</th><th>Decision</th></tr><tr><td>555-0101</td><td>Keep first entry</td></tr><tr><td>5550101</td><td>Duplicate</td></tr><tr><td>555-0199</td><td><mark>Check number</mark></td></tr></table></figure></article>
-<article><div><small>02 / PDF TO EXCEL</small><h2>A five-dollar discrepancy</h2><p>The extractor reads line items from a sample text PDF, recalculates the total and flags the difference. A second copy of the same invoice stays out of the totals.</p><a href="invoices.xlsx">Download invoice checks (.xlsx)</a></div>
-<figure><table><tr><th>Invoice A-102</th><th>USD</th></tr><tr><td>Editing · 3 × $30</td><td>90.00</td></tr><tr><td>Printed total</td><td>95.00</td></tr><tr><td>Difference</td><td><mark>+5.00</mark></td></tr></table></figure></article>
-<article><div><small>03 / CUSTOMER SUPPORT</small><h2>Try a booking enquiry</h2><p>A local text classifier picks an approved FAQ reply or prepares a question for the team. Try asking about a refund. No messages are sent and no slots are reserved.</p><a href="Studio-Assistant.html">Open the interactive demo →</a></div>
-<figure><blockquote>How much?</blockquote><blockquote>A 30-minute portrait session costs $85 and includes three edited photos.</blockquote></figure></article>
-<aside id="contact"><h2>What takes up your time?</h2><p>Tell me the input format, approximate volume and what the finished result should look like. If we met on a freelance platform, please reply there.</p><p>GitHub enquiries are public. Keep names, private data, files and credentials out of your post.</p><a class="btn" href="https://github.com/artemoffM8/automation-portfolio/issues/new">Start a public GitHub enquiry</a></aside></main>
-<footer>artemoffM8 <a href="https://github.com/artemoffM8">GitHub profile</a></footer></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>artemoffM8 — Python automation, bots and data tools</title>
+  <meta name="description" content="Explore six working demos of Python automation, from invoice checks and spreadsheet cleanup to Telegram and CRM workflows.">
+  <meta name="theme-color" content="#090d10">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preload" href="assets/Manrope.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="flows.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="i-pdf" viewBox="0 0 24 24"><path d="M4 16v4h16v-4M12 3v12m-5-5 5 5 5-5"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M10 13.9a5 5 0 0 0 7.55.55l3-3a5 5 0 0 0-7.07-7.07l-1.6 1.6M14 10a5 5 0 0 0-7.55-.55l-3 3a5 5 0 0 0 7.07 7.07l1.6-1.6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></symbol>
+  <symbol id="i-gh" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.5 11.5 0 0 0-3.63 22.41c.58.1.78-.25.78-.55v-2.15c-3.2.7-3.87-1.35-3.87-1.35-.53-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.71 1.25 3.37.95.1-.75.4-1.25.73-1.54-2.55-.3-5.24-1.28-5.24-5.7 0-1.26.45-2.3 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.32 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.5 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.84 1.19 3.1 0 4.43-2.69 5.4-5.26 5.69.42.35.78 1.06.78 2.14v3.16c0 .3.21.66.79.55A11.5 11.5 0 0 0 12 .7Z"/></symbol>
+</svg>
+<a class="skip" href="#projects" data-ru="К проектам">Skip to projects</a>
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img width="35" height="30" src="assets/mark.svg" alt="">artemoffM8</a>
+    <nav id="links">
+      <a href="#projects" data-ru="Проекты">Projects</a>
+      <a href="#services" data-ru="Услуги">Services</a>
+      <a href="#contact" data-ru="Связаться">Contact</a>
+    </nav>
+    <div class="tools">
+      <div class="languages" role="group" aria-label="Language / Язык"><button type="button" lang="en" aria-label="English" data-locale="en" aria-pressed="true">EN</button><span></span><button type="button" lang="ru" aria-label="Русский" data-locale="ru" aria-pressed="false">RU</button></div>
+      <a class="github" href="https://github.com/artemoffM8" aria-label="GitHub" target="_blank" rel="noopener"><svg class="i"><use href="#i-gh"/></svg><span>GitHub</span><svg class="i small"><use href="#i-out"/></svg></a>
+      <button class="menu" aria-label="Menu / Меню" aria-controls="links" aria-expanded="false"><svg class="i"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="hero wrap" aria-labelledby="headline">
+  <div class="intro">
+    <div class="availability"><i></i><span data-ru="Беру проекты на фрилансе">Available for freelance work</span></div>
+    <h1 id="headline"><span data-ru="Автоматизирую">I automate</span><br><em data-ru="ручную работу.">repetitive work.</em></h1>
+    <p data-ru="Мои скрипты на Python сверяют отчёты, а Telegram-боты передают заявки в CRM через API.">I build Python scripts, Telegram bots and API integrations to clean up data, check invoices and handle customer requests.</p>
+    <div class="actions">
+      <a href="#projects" class="btn primary"><span data-ru="Мои проекты">View projects</span><svg class="i"><use href="#i-down"/></svg></a>
+      <a class="btn outline" href="Automation-Samples.pdf" download><svg class="i"><use href="#i-pdf"/></svg><span data-ru="PDF на английском">Download PDF</span></a>
+    </div>
+  </div>
+  <div class="art"><img src="assets/stack.svg" fetchpriority="high" width="700" height="540" alt=""></div>
+</section>
+<section class="work" id="projects">
+ <div class="wrap">
+  <div class="section-top">
+    <h2><span data-ru="Избранные проекты">Selected projects</span><span class="mint">.</span></h2>
+    <div class="filters" role="group" aria-label="Filter projects / Фильтр проектов">
+      <button data-filter="all" aria-pressed="true" data-ru="Все">All</button>
+      <button data-filter="data" aria-pressed="false" data-ru="Данные">Data</button>
+      <button data-filter="bots" aria-pressed="false" data-ru="Боты">Bots</button>
+      <button data-filter="api" aria-pressed="false" data-ru="Интеграции">Integrations</button>
+    </div>
+  </div>
+  <div class="cards" id="cards"></div>
+  <noscript><p>Interactive demos require JavaScript. You can also download the sample files here.</p><div class="actions"><a class="btn outline" href="directory.xlsx">Directory cleanup</a><a class="btn outline" href="invoices.xlsx">Invoice checks</a><a class="btn outline" href="Studio-Assistant.html">Studio assistant</a></div></noscript>
+  <p class="caption"><svg class="i" viewBox="0 0 24 24"><path d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5zM8.6 11.7l2.4 2.5 4.9-5"/></svg><span data-ru="Все демо работают в браузере на вымышленных данных.">All demos run in your browser using fictional data.</span></p>
+ </div>
+</section>
+<section class="services wrap" id="services">
+ <h2><span data-ru="Чем могу помочь">What I can build</span><span class="mint">.</span></h2>
+ <div class="scopes">
+  <article><span class="num">01 /</span><h3 data-ru="Отчёты и сверки">Reports and reconciliation</h3><p data-ru="Пришлите обезличенный образец и контрольный итог. Я подготовлю Excel с привязкой к исходным строкам и списком расхождений.">Share a redacted sample and the total you expect. I’ll build a workbook that lists discrepancies and links each one to its source row.</p></article>
+  <article><span class="num">02 /</span><h3 data-ru="Боты для приёма заявок">Booking and support bots</h3><p data-ru="Согласуем один путь клиента. Бот соберёт заявку, выдаст номер и передаст менеджеру вопросы, для которых нет готового ответа.">We’ll map one customer journey. The bot will collect requests, assign reference numbers and hand unfamiliar questions to your team.</p></article>
+  <article><span class="num">03 /</span><h3 data-ru="Обмен данными по API">API integrations</h3><p data-ru="Свяжу форму с CRM. На тестовых событиях проверю, как система обрабатывает ошибки и повторные отправки. Передам инструкцию.">I’ll connect your form to a CRM, test failed and repeated submissions, and document how to check the results.</p></article>
+ </div>
+</section>
+<section class="wrap contact" id="contact">
+ <div class="panel">
+  <div><h2 data-ru="Какую задачу автоматизируем?">What takes up your time?</h2>
+   <p data-ru="Опишите задачу, объём данных и желаемый результат. Если мы познакомились на бирже, отправьте описание там.">Tell me what comes in, how much there is and what you need back. If we met on a freelance platform, send the brief there.</p>
+  </div>
+  <div class="contact-actions">
+   <button class="btn primary" id="copy"><span data-ru="Скопировать шаблон задачи">Copy a project brief</span><svg class="i" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg></button>
+   <a class="contact-link" href="https://github.com/artemoffM8/automation-portfolio/issues/new" target="_blank" rel="noopener"><span data-ru="Публичный вопрос на GitHub">Ask publicly on GitHub</span><svg class="i small"><use href="#i-out"/></svg></a>
+  </div>
+  <small data-ru="Вопросы на GitHub видны всем. Не публикуйте личные данные, файлы и пароли.">GitHub issues are public. Keep personal details, files and credentials private.</small>
+  <textarea id="brief" aria-label="Project brief / Описание задачи" hidden readonly rows="6"></textarea>
+ </div>
+</section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><img width="28" height="24" src="assets/mark.svg" alt="">artemoffM8</a><a href="#top" class="contact-link"><span data-ru="Наверх">Back to top</span><svg class="i up"><use href="#i-down"/></svg></a></footer>
+<dialog id="project" aria-labelledby="project-title" aria-describedby="project-about">
+ <div class="dialog-body">
+  <div class="dialog-tools"><span id="demo-type"></span><button type="button" class="share"><svg class="i"><use href="#i-share"/></svg><span data-ru="Ссылка на демо">Copy demo link</span></button><button type="button" class="dismiss" aria-label="Close / Закрыть" autofocus><svg class="i"><use href="#i-x"/></svg></button></div>
+  <input hidden readonly aria-label="Demo URL" id="demo-url">
+  <h2 id="project-title"></h2>
+  <p id="project-about"></p>
+  <div id="showcase"></div>
+  <p class="local-note" data-ru="Учебный пример. Используйте вымышленные данные. Введённые значения остаются в браузере.">Sample only. Use fictional data. Your entries stay in this browser.</p>
+ </div>
+</dialog>
+</body>
+</html>

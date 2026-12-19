@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" fill="none">
+<defs>
+ <radialGradient id="a"><stop stop-color="#a5403b" stop-opacity=".57"/><stop offset="1" stop-color="#a5403b" stop-opacity=".08"/></radialGradient>
+ <linearGradient id="face" x2="1" y2="1"><stop stop-color="#a5403b"/><stop offset="1" stop-color="#161b21"/></linearGradient>
+ <linearGradient id="edge" x2=".82" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#ff966d"/><stop offset="1" stop-color="#a5403b"/></linearGradient>
+ <linearGradient id="accent" x1=".2" y1="0" x2=".55" y2="1"><stop stop-color="#ff966d"/><stop offset="1" stop-color="#a5403b"/></linearGradient>
+ <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r=".84" fill="#ff966d" opacity=".21"/></pattern>
+</defs>
+<path fill="#101519" d="M0 0h400v210H0z"/><path fill="url(#a)" d="M0 0h400v210H0z"/><path fill="url(#grid)" d="M0 0h400v210H0z"/>
+<g opacity=".28" stroke="#ff966d" stroke-width="1.2"><path d="M-4 86h57l24 24h61m266 4h-58l-30-30h-68M46 156h18l24-24h61m136-61h24l21-21h32" stroke-dasharray="3 4"/></g>
+<g fill="#ff966d"><circle cx="77" cy="110" r="2"/><circle cx="346" cy="114" r="2"/><circle cx="328" cy="162" r="1.4"/><circle cx="64" cy="156" r="1.6"/><circle cx="88" cy="47" r="1.5"/></g>
+<g transform="rotate(10 205 100)"><rect x="167" y="33" width="101" height="138" rx="10" stroke="#ffb394" stroke-opacity=".6" fill="url(#face)"/></g>
+<g transform="rotate(-8 195 100)"><path d="M140 45Q140 32 153 32H219L252 65V164Q252 176 240 176H153Q140 176 140 164Z" fill="url(#face)" stroke="url(#edge)" stroke-width="1.6"/>
+<path d="M219 32 252 65H231Q219 65 219 53Z" fill="url(#accent)"/>
+<path d="M160 57h35M160 90h70M160 107h58M160 125h70M160 142h31" stroke="#ffd5bc" stroke-linecap="round" stroke-width="5" opacity=".66"/>
+<rect x="109" y="68" width="61" height="40" rx="9" stroke="#ffcdba" fill="url(#accent)"/>
+<text font-family="Arial,sans-serif" font-weight="bold" font-size="21" fill="white" x="119" y="95">PDF</text></g>
+<circle cx="256" cy="140" r="28" fill="#381e1f" stroke="#ff9a76" stroke-width="8"/><path d="m276 160 19 18" stroke="#ffc2a1" stroke-width="10" stroke-linecap="round"/><path d="M256 124v32m9-25h-13a4.5 4.5 0 0 0 0 9h8a4.5 4.5 0 0 1 0 9h-13" stroke="#ffc5a6" stroke-width="3.2" stroke-linecap="round"/>
+</svg>
