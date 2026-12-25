@@ -1,8 +1,8 @@
-# artemoffM8 · Python automation
+# Automation portfolio · Six interactive demos
 
 [View the portfolio in English](https://artemoffm8.github.io/automation-portfolio/?lang=en) · [Открыть на русском](https://artemoffm8.github.io/automation-portfolio/?lang=ru) · [Three sample projects in PDF](Automation-Samples.pdf)
 
-Six interactive examples with fictional data. Each runs in your browser. The examples demonstrate individual steps in an automation workflow. They do not connect to live business accounts.
+What happens when a customer submits the same booking twice or an invoice total is off by $5? Try the examples below with fictional records. The simulations run locally in your browser using JavaScript. They have no connection to live business accounts.
 
 | Demo | Try it |
 | --- | --- |
@@ -13,8 +13,16 @@ Six interactive examples with fictional data. Each runs in your browser. The exa
 | [Form to CRM](https://artemoffm8.github.io/automation-portfolio/?lang=en#demo-crm) | Validate JSON locally, replay an event or try a malformed email. |
 | [Studio assistant](https://artemoffm8.github.io/automation-portfolio/?lang=en#demo-studio) | Ask about pricing and try a refund question to see the handoff. |
 
-The portfolio uses plain HTML, CSS and JavaScript. No build step or API key is required. The site remembers your preferred language locally. Each demo clears its state on close. The original [standalone assistant](Studio-Assistant.html) is still available.
+## Explore the code
 
-For an estimate, share the input format, approximate volume and desired output on the platform where we met. For public questions, open a GitHub issue. Keep personal details, files and credentials private.
+- [Data checks](data.js) handle spreadsheet conflicts, invoice totals and ad report comparisons.
+- [Customer workflows](flows.js) handle booking retries, CRM validation and the studio assistant.
+- [Navigation and language selection](site.js) support direct links to each demo in English and Russian.
+
+Open [index.html](index.html) locally in a browser after downloading the repository. No build step or API key is required. The site remembers your preferred language locally and clears demo state on close. The [standalone assistant](Studio-Assistant.html) is also available.
+
+## Contact
+
+For an estimate, share the input format, approximate volume and desired output on the platform where we met. For public questions, [open a GitHub issue](https://github.com/artemoffM8/automation-portfolio/issues/new). Keep personal details, files and credentials private.
 
 Manrope is bundled under the [SIL Open Font License](assets/OFL.txt).
