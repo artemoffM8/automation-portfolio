@@ -1,6 +1,16 @@
-# Automation portfolio · Six interactive demos
+# Automation portfolio
 
 [View the portfolio in English](https://artemoffm8.github.io/automation-portfolio/?lang=en) · [Открыть на русском](https://artemoffm8.github.io/automation-portfolio/?lang=ru) · [Three sample projects in PDF](Automation-Samples.pdf)
+
+## Replay Lab · Python and SQLite
+
+A worker saves an appointment and crashes before replying. Replay the same booking 100 times to see how one database constraint changes the outcome. The viewer shows recorded results from real SQLite runs.
+
+[Open the experiment](https://artemoffm8.github.io/automation-portfolio/replay/?lang=en) · [На русском](https://artemoffm8.github.io/automation-portfolio/replay/?lang=ru) · [Run the Python code and tests](replay/)
+
+[![Plain inserts create 100 bookings. A unique event ID leaves one.](replay/comparison.svg)](https://artemoffm8.github.io/automation-portfolio/replay/?lang=en)
+
+## Six browser demos
 
 What happens when a customer submits the same booking twice or an invoice total is off by $5? Try the examples below with fictional records. The simulations run locally in your browser using JavaScript. They have no connection to live business accounts.
 

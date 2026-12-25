@@ -1,0 +1,25 @@
+name: Replay Lab
+on:
+  push:
+    branches: [main]
+    paths: ['replay/**', '.github/workflows/replay.yml']
+  pull_request:
+    paths: ['replay/**', '.github/workflows/replay.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Test transaction boundaries and concurrent deliveries
+        working-directory: replay
+        run: python3 -m unittest -v
+      - name: Reproduce published results from SQLite
+        working-directory: replay
+        run: |
+          python3 build.py
+          git diff --exit-code -- index.html comparison.svg
