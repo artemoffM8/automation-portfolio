@@ -2,7 +2,7 @@
 
 **When should an assistant hold back a result?** A fictional print shop asks how many cards it has. The answer depends on which orders count and whether the rows agree.
 
-[Try it in English](https://artemoffm8.github.io/automation-portfolio/showcase/jarvis/?lang=en) · [На русском](https://artemoffm8.github.io/automation-portfolio/showcase/jarvis/?lang=ru) · [Python](experiment.py) · [Tests](test_experiment.py)
+[Try it in English](https://artemoffm8.github.io/automation-portfolio/showcase/jarvis/?lang=en) · [Разбор на GitHub](README.ru.md) · [Демо на русском](https://artemoffm8.github.io/automation-portfolio/showcase/jarvis/?lang=ru) · [Python](experiment.py) · [Tests](test_experiment.py)
 
 ![The print shop example produces a draft for ready orders, asks which rows to include when scope is unclear, and pauses on a repeated ID.](results.svg)
 

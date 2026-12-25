@@ -2,7 +2,7 @@
 
 **Can the winner change without changing a single result?** Two fictional agents complete different assignments. Compare all recorded outcomes, then restrict the comparison to tasks both agents attempted.
 
-[Try it in English](https://artemoffm8.github.io/automation-portfolio/showcase/agent-lab/?lang=en) · [На русском](https://artemoffm8.github.io/automation-portfolio/showcase/agent-lab/?lang=ru) · [Python](experiment.py) · [Tests](test_experiment.py)
+[Try it in English](https://artemoffm8.github.io/automation-portfolio/showcase/agent-lab/?lang=en) · [Разбор на GitHub](README.ru.md) · [Демо на русском](https://artemoffm8.github.io/automation-portfolio/showcase/agent-lab/?lang=ru) · [Python](experiment.py) · [Tests](test_experiment.py)
 
 ![A leads 7/10 to 4/7 across all tasks. B leads 4/6 to 3/6 on shared tasks.](results.svg)
 
