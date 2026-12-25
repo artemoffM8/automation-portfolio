@@ -1,5 +1,7 @@
 # Automation portfolio
 
+[Engineering portfolio](https://artemoffm8.github.io/automation-portfolio/engineering/) · [Портфолио на русском](https://artemoffm8.github.io/automation-portfolio/engineering/ru.html) · [Résumé (PDF)](engineering/artemoffM8-Resume.pdf) · [NAMI for iOS](https://github.com/artemoffM8/nami)
+
 [View the portfolio in English](https://artemoffm8.github.io/automation-portfolio/?lang=en) · [Открыть на русском](https://artemoffm8.github.io/automation-portfolio/?lang=ru) · [Three sample projects in PDF](Automation-Samples.pdf)
 
 ## Two experiments in verification

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="I build iOS apps and Python tools. I test how they recover from a crash, handle duplicate requests and flag conflicting data.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://raw.githubusercontent.com; style-src 'self'; font-src 'self'; form-action 'none'; base-uri 'none'">
+<title>artemoffM8 · Software Engineer · Python &amp; Swift</title>
+<link rel="alternate" hreflang="ru" href="ru.html">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="work.css">
+</head>
+<body>
+<header>
+<a class="brand" href="https://github.com/artemoffM8"><img width="33" height="28" alt="" src="../assets/mark.svg">artemoffM8</a>
+<nav aria-label="Navigation"><a href="#nami" class="optional">NAMI</a><a href="#replay" class="optional">Replay Lab</a><a href="#contact">Contact</a><a lang="ru" href="ru.html">Русский</a></nav>
+</header>
+<main>
+<section class="intro">
+<div>
+<div class="kicker">Software engineer &nbsp; / &nbsp; artemoffM8</div>
+<h1>Python &amp; Swift<span>for reliable software</span></h1>
+<p>I build iOS apps and Python tools. I test how they recover from a crash, handle duplicate requests and flag conflicting data.</p>
+<div class="links"><a class="button" href="artemoffM8-Resume.pdf">Résumé · PDF ↓</a><a href="https://github.com/artemoffM8">GitHub ↗</a><a href="../?lang=en">Automation demos</a></div>
+</div>
+<a class="preview" href="#nami" aria-label="Explore NAMI for iOS">
+<img src="https://raw.githubusercontent.com/artemoffM8/nami/main/docs/screenshots/02-board.png" width="368" height="800" alt="NAMI puzzle board">
+<img src="https://raw.githubusercontent.com/artemoffM8/nami/main/docs/screenshots/03-hint.png" width="368" height="800" alt="NAMI showing a step-by-step hint">
+</a>
+</section>
+<section class="feature" id="nami">
+<div><div class="kicker">01 &nbsp; / &nbsp; SwiftUI · SwiftData · XCTest</div>
+<h2>NAMI · Sudoku for iOS</h2>
+<p>A single move changes a digit, clears notes and can earn points. I grouped these events into one command so a game can restore its board and score together.</p>
+<div class="links"><a href="https://github.com/artemoffM8/nami">View NAMI ↗</a><a href="https://github.com/artemoffM8/nami/blob/main/Packages/NamiDomain/Tests/NamiDomainTests/SessionJournalTests.swift#L259">Replay test</a></div></div>
+<div>
+<div class="stats">
+<div><b>21</b><span>solving techniques</span></div>
+<div><b>345</b><span>catalog puzzles</span></div>
+<div><b>176</b><span>Swift package tests</span></div>
+</div>
+<details class="details"><summary>Why a drill needs more than 81 digits</summary>
+<p>A previous deduction may have eliminated a candidate. Rebuilding the grid from digits alone can bring it back, changing the next hint. A drill carries those earlier eliminations into the exercise. <a href="https://github.com/artemoffM8/nami/blob/main/Packages/NamiDomain/Tests/NamiDomainTests/DojoTests.swift">See the tests</a>.</p></details>
+</div></section>
+<section class="feature" id="replay">
+<div><div class="kicker">02 &nbsp; / &nbsp; Python · SQLite</div><h2>Replay Lab</h2>
+<p>A worker saves an appointment and exits before replying. I reproduced that failure with a separate Python process and checked what survived each retry through a new database connection.</p>
+<div class="links"><a href="../replay/?lang=en">Replay the failure →</a><a href="https://github.com/artemoffM8/automation-portfolio/tree/main/replay">Code and tests</a></div></div>
+<figure class="compare">
+<figcaption class="sub">Stored rows · 100 deliveries of one request</figcaption>
+<div class="result">Plain insert <b>100</b></div><div class="track"></div>
+<div class="result">Unique event ID <b>1</b></div><div class="track one"></div>
+<p>One local SQLite database per policy. The experiment covers the booking record only.</p></figure>
+</section>
+<section id="decisions"><div class="kicker">03 &nbsp; / &nbsp; Python · Synthetic data</div>
+<h2>Checking an answer</h2>
+<p>Two small exercises with fixed inputs. Both run offline without calling a model.</p>
+<div class="split">
+<article><div class="tag">Evaluation</div><h3>Agent Reliability Lab</h3><p>Compare two fictional agents on all tasks, then switch to the tasks both attempted. The leader changes even though every individual result stays the same.</p><div class="links"><a href="../showcase/agent-lab/?lang=en">Try the example →</a><a href="https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/agent-lab">Read on GitHub</a></div></article>
+<article><div class="tag">Data validation</div><h3>JARVIS</h3><p>A print shop needs a card count. Choose which orders to include, then see why a repeated order ID can put the draft on hold.</p><div class="links"><a href="../showcase/jarvis/?lang=en&amp;case=ambiguous">Try the example →</a><a href="https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/jarvis">Read on GitHub</a></div></article>
+</div></section>
+</main>
+<footer id="contact"><div><h3>Project inquiries</h3>
+<p>For private inquiries, use the platform where we met. GitHub issues are public. Please leave out personal details, credentials and client files.</p></div>
+<a class="button" href="https://github.com/artemoffM8/automation-portfolio/issues/new">Ask a public question ↗</a></footer>
+</body></html>

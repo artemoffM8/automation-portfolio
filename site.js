@@ -88,6 +88,8 @@
   function changeLang(next,update=false){
     lang=next;
     document.documentElement.lang=lang;
+    const profile = $('#engineer-link');
+    if(profile) profile.href=lang==='ru'?'engineering/ru.html':'engineering/';
     const lab = $('#lab-link');
     if(lab) lab.href='replay/?lang='+lang;
     const comparison = $('#agent-example'), assistant = $('#jarvis-example');

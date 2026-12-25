@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Я создаю приложения для iOS и инструменты на Python. Проверяю, как они восстанавливаются после сбоя, обрабатывают повторы и находят противоречия в данных.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://raw.githubusercontent.com; style-src 'self'; font-src 'self'; form-action 'none'; base-uri 'none'">
+<title>artemoffM8 · Разработчик · Python и Swift</title>
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="work.css">
+</head>
+<body>
+<header>
+<a class="brand" href="https://github.com/artemoffM8"><img width="33" height="28" alt="" src="../assets/mark.svg">artemoffM8</a>
+<nav aria-label="Навигация"><a href="#nami" class="optional">NAMI</a><a href="#replay" class="optional">Replay Lab</a><a href="#contact">Связь</a><a lang="en" href="index.html">English</a></nav>
+</header>
+<main>
+<section class="intro">
+<div>
+<div class="kicker">Разработчик ПО &nbsp; / &nbsp; artemoffM8</div>
+<h1>Python &amp; Swift<span>и надёжность ПО</span></h1>
+<p>Я создаю приложения для iOS и инструменты на Python. Проверяю, как они восстанавливаются после сбоя, обрабатывают повторы и находят противоречия в данных.</p>
+<div class="links"><a class="button" href="artemoffM8-Resume.pdf">Резюме · PDF на английском ↓</a><a href="https://github.com/artemoffM8">GitHub ↗</a><a href="../?lang=ru">Демо автоматизации</a></div>
+</div>
+<a class="preview" href="#nami" aria-label="Подробнее о NAMI для iOS">
+<img src="https://raw.githubusercontent.com/artemoffM8/nami/main/docs/screenshots/02-board.png" width="368" height="800" alt="Игровое поле NAMI">
+<img src="https://raw.githubusercontent.com/artemoffM8/nami/main/docs/screenshots/03-hint.png" width="368" height="800" alt="Пошаговая подсказка NAMI">
+</a>
+</section>
+<section class="feature" id="nami">
+<div><div class="kicker">01 &nbsp; / &nbsp; SwiftUI · SwiftData · XCTest</div>
+<h2>NAMI · Судоку для iOS</h2>
+<p>Один ход меняет цифру, убирает пометки и может принести очки. Я объединил эти события в одну команду, чтобы доска и счёт восстанавливались вместе.</p>
+<div class="links"><a href="https://github.com/artemoffM8/nami/blob/main/README.ru.md">О проекте ↗</a><a href="https://github.com/artemoffM8/nami/blob/main/Packages/NamiDomain/Tests/NamiDomainTests/SessionJournalTests.swift#L259">Тест восстановления</a></div></div>
+<div>
+<div class="stats">
+<div><b>21</b><span>техника решения</span></div>
+<div><b>345</b><span>задач в каталоге</span></div>
+<div><b>176</b><span>тестов модулей Swift</span></div>
+</div>
+<details class="details"><summary>Почему для тренировки мало 81 цифры</summary>
+<p>Ранее игрок мог исключить кандидата. Если восстановить поле только по цифрам, этот вариант вернётся и изменит следующую подсказку. Поэтому тренировка учитывает и предыдущие исключения. <a href="https://github.com/artemoffM8/nami/blob/main/Packages/NamiDomain/Tests/NamiDomainTests/DojoTests.swift">Посмотреть тесты</a>.</p></details>
+</div></section>
+<section class="feature" id="replay">
+<div><div class="kicker">02 &nbsp; / &nbsp; Python · SQLite</div><h2>Replay Lab</h2>
+<p>Процесс сохранил запись на приём и завершился до отправки ответа. Я воспроизвёл этот сбой в отдельном процессе Python. После каждой попытки проверял результат через новое подключение к базе.</p>
+<div class="links"><a href="../replay/?lang=ru">Повторить сбой →</a><a href="https://github.com/artemoffM8/automation-portfolio/tree/main/replay">Код и тесты</a></div></div>
+<figure class="compare">
+<figcaption class="sub">Строк в базе · 100 доставок одной заявки</figcaption>
+<div class="result">Простая вставка <b>100</b></div><div class="track"></div>
+<div class="result">Уникальный ID события <b>1</b></div><div class="track one"></div>
+<p>Для каждого варианта использована отдельная база SQLite. Проверка охватывает только сохранение записи.</p></figure>
+</section>
+<section id="decisions"><div class="kicker">03 &nbsp; / &nbsp; Python · Вымышленные данные</div>
+<h2>Проверка результата</h2>
+<p>Два учебных примера с заданными входными данными. Оба работают локально без вызова моделей.</p>
+<div class="split">
+<article><div class="tag">Оценка агентов</div><h3>Agent Reliability Lab</h3><p>Сравни двух вымышленных агентов по всем задачам, затем оставь только общие. Лидер поменяется, хотя результаты отдельных прогонов останутся прежними.</p><div class="links"><a href="../showcase/agent-lab/?lang=ru">Открыть пример →</a><a href="https://github.com/artemoffM8/automation-portfolio/blob/main/showcase/agent-lab/README.ru.md">Разбор на GitHub</a></div></article>
+<article><div class="tag">Проверка данных</div><h3>JARVIS</h3><p>Типографии нужно посчитать открытки. Выбери, какие заказы учитывать, и посмотри, почему при повторе номера заказа нужно остановить подготовку черновика.</p><div class="links"><a href="../showcase/jarvis/?lang=ru&amp;case=ambiguous">Открыть пример →</a><a href="https://github.com/artemoffM8/automation-portfolio/blob/main/showcase/jarvis/README.ru.md">Разбор на GitHub</a></div></article>
+</div></section>
+</main>
+<footer id="contact"><div><h3>Связь по проектам</h3>
+<p>Для личного сообщения используй площадку, где мы познакомились. Вопросы на GitHub видны всем. Не прикладывай личные данные, пароли и файлы заказчиков.</p></div>
+<a class="button" href="https://github.com/artemoffM8/automation-portfolio/issues/new">Задать публичный вопрос ↗</a></footer>
+</body></html>
