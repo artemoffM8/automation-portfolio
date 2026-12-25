@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img">
+<title>AGENT RELIABILITY LAB / fictional examples</title>
+<rect width="960" height="240" rx="18" fill="#121a29"/>
+<g font-family="Arial,sans-serif" fill="#f3f5ff">
+<g font-family="Menlo,monospace" font-size="16" letter-spacing="1.5">
+<text x="32" y="38" fill="#c4b4ff">AGENT RELIABILITY LAB</text><text x="928" y="38" text-anchor="end" fill="#aebed5">SYNTHETIC DATA</text></g>
+<path d="M32 58H928" stroke="#394154"/><text x="32" y="98" font-weight="bold" font-size="25">All recorded tasks</text><text x="32" y="141" fill="#c4b4ff" font-size="22">A</text>
+<rect x="68" y="124" width="248" height="19" rx="5" fill="#30394c"/>
+<rect x="68" y="124" width="173.600" height="19" rx="5" fill="#c4b4ff"/>
+<text x="338" y="142" font-size="23">7 / 10</text><text x="32" y="189" fill="#8ecbff" font-size="22">B</text>
+<rect x="68" y="172" width="248" height="19" rx="5" fill="#30394c"/>
+<rect x="68" y="172" width="141.714" height="19" rx="5" fill="#8ecbff"/>
+<text x="338" y="190" font-size="23">4 / 7</text><text x="498" y="98" font-weight="bold" font-size="25">Same six tasks</text><text x="498" y="141" fill="#c4b4ff" font-size="22">A</text>
+<rect x="534" y="124" width="248" height="19" rx="5" fill="#30394c"/>
+<rect x="534" y="124" width="124.000" height="19" rx="5" fill="#c4b4ff"/>
+<text x="804" y="142" font-size="23">3 / 6</text><text x="498" y="189" fill="#8ecbff" font-size="22">B</text>
+<rect x="534" y="172" width="248" height="19" rx="5" fill="#30394c"/>
+<rect x="534" y="172" width="165.333" height="19" rx="5" fill="#8ecbff"/>
+<text x="804" y="190" font-size="23">4 / 6</text></g></svg>

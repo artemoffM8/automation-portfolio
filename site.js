@@ -90,6 +90,9 @@
     document.documentElement.lang=lang;
     const lab = $('#lab-link');
     if(lab) lab.href='replay/?lang='+lang;
+    const comparison = $('#agent-example'), assistant = $('#jarvis-example');
+    if(comparison) comparison.href='showcase/agent-lab/?lang='+lang;
+    if(assistant) assistant.href='showcase/jarvis/?lang='+lang+'&case=ambiguous';
     document.title=t(['artemoffM8 — Python automation, bots and data tools','artemoffM8 — автоматизация на Python, боты и работа с данными']);
     translations.forEach(([el,en])=>{ el.textContent=t([en,el.dataset.ru]); });
     $$('[data-locale]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.locale===lang)));

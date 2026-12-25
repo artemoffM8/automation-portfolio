@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>__NAME__ · artemoffM8</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#141d2b;background:#f5f5f0;font:16px/1.5 system-ui,-apple-system,sans-serif;--accent:#6046b2;--light:#c4b4ff;--line:#d5d9d7;--mono:ui-monospace,Menlo,monospace}
+body.jarvis{--accent:#086751;--light:#61e1c0}
+main{width:min(1060px,93%);margin:auto}
+header,footer,.between,nav,.actions{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{padding:18px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:720;letter-spacing:-.7px;font-size:19px;display:flex;align-items:center;gap:10px}
+.mark{background:var(--accent);height:30px;width:30px;display:grid;place-items:center;border-radius:9px;color:white}
+.jarvis .plot,.agent-lab .stamp{display:none}
+a{color:inherit;text-underline-offset:4px}nav,footer{font-size:14px}
+button{color:inherit;background:transparent;cursor:pointer;font:550 14px/1.35 system-ui;border:1px solid #c9cfcf;padding:11px 15px;border-radius:9px}
+button:hover{border-color:var(--accent)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #4d86fb;outline-offset:3px}
+#lang{padding:6px 11px}button[aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent)}
+.intro{padding:34px 0 24px}.small,.eyebrow,.tag,.micro{font:550 12px/1.35 var(--mono);letter-spacing:.045em}
+.eyebrow{color:var(--accent)}h1,h2,p{margin:0}
+h1{font-size:clamp(35px,4.7vw,57px);line-height:1.04;letter-spacing:-.055em;max-width:950px;text-wrap:balance;margin:11px 0 14px}
+.intro p{max-width:780px;font-size:17px;color:#434c59}
+#cases{display:flex;gap:8px;margin-bottom:15px;flex-wrap:wrap}
+#cases button{flex:auto;text-align:left}#cases span{font:12px var(--mono);opacity:.8;margin-right:8px}
+.panel{padding:24px 26px;background:#121a29;color:#f5f7fc;border-radius:18px}
+.panel .small{color:#bbcadf}.panel .small:first-child{color:var(--light)}
+.panel .between:first-child{padding-bottom:18px;border-bottom:1px solid #394154}
+#result{color:var(--light);font-weight:710;font-size:clamp(28px,4vw,47px);letter-spacing:-.04em;line-height:1.12}
+#detail{color:#c6d3e4;margin-top:8px;font-size:15px}
+.summary{padding:19px 0 0}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;margin:19px 0}
+.big{font-size:clamp(30px,5vw,54px);font-weight:660;letter-spacing:-.055em;line-height:1.25;font-variant-numeric:tabular-nums}
+.track{height:13px;border-radius:5px;background:#30394c;margin:12px 0;overflow:hidden}
+.track i{display:block;height:100%;border-radius:5px}
+.agent{color:var(--light)}.agent:last-child{color:#8ecbff}
+.agent i{background:currentColor}
+.numbers{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.agent .micro{color:#cad3e2}
+.matrix{display:grid;grid-template-columns:22px repeat(11,1fr);gap:5px;text-align:center;align-items:center}
+.matrix b{color:#bccee7;font:500 12px var(--mono)}.cell{padding:7px 0;font:600 16px var(--mono);border-radius:6px;background:#222d40;color:#bbcadf}
+.pass{color:#65edc9;background:#123d3c}.fail{background:#49323b;color:#ffaf9e}.unknown{background:#524228;color:#ffde9e}.excluded{background:repeating-linear-gradient(130deg,#30394b,#30394b 4px,#262f40 4px,#262f40 9px)}
+.legend{display:flex;gap:17px;flex-wrap:wrap;font-size:13px;color:#c5d2e6;margin-top:12px}
+.sheet{display:grid;grid-template-columns:1.15fr 1fr;gap:34px;align-items:center;margin-top:18px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:right;font-size:15px;padding:12px 4px;border-bottom:1px solid #374255}th{font-size:13px;color:#b8c5d8;font-weight:510}th:first-child,td:first-child{text-align:left}td:first-child{font-family:var(--mono)}
+.ignored{color:#a7b3c6}.issue{color:#ffb3a5}
+.sheet .summary{padding:0}.tag{margin-bottom:10px;color:var(--light)}.math{font-family:var(--mono);font-size:14px;color:#a6e2d5;margin-top:16px}
+.actions{justify-content:flex-start;gap:8px;margin-top:16px}.actions button{border-color:#6b8593}
+.story{display:grid;grid-template-columns:1fr 2fr;gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}h2{font-size:23px;letter-spacing:-.04em;line-height:1.2}.story p{color:#354458}
+details{padding:18px 0;font-size:15px}summary{cursor:pointer;color:var(--accent);font-weight:650}details p{max-width:760px;margin:12px 0}pre{background:white;border-radius:9px;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere}footer{color:#445269;padding:12px 0 32px}.small{color:#586577}
+@media(max-width:750px){.sheet,.story{grid-template-columns:1fr;gap:20px}.story{gap:9px}.pair{gap:20px}.panel{padding:19px 16px}.small,.eyebrow{font-size:11px}.matrix{gap:3px;grid-template-columns:16px repeat(11,1fr)}.matrix b{font-size:10px}#cases button{flex:1 1 43%;font-size:13px;padding:10px 8px}#cases span{display:none}.intro{padding:22px 0 18px}.intro p{font-size:15px}.numbers{gap:5px}.legend{gap:5px 12px}.agent .micro{font-size:11px}}
+@media(max-width:480px){.brand{font-size:16px;gap:6px}nav{gap:9px;font-size:12px}header{gap:7px;padding:12px 0}.matrix b{font-size:9px}.mark{width:25px;height:25px}.pair{gap:12px}.between{gap:8px}.panel{padding:16px 12px}td{font-size:13px}th{font-size:12px;overflow-wrap:anywhere}.sheet{gap:16px}.matrix{gap:2px}.story{padding:17px 0}.agent .big{width:100%}.cell{font-size:14px}.intro h1{font-size:33px}}
+</style>
+</head>
+<body class="__KEY__">
+<main>
+<header><div class="brand"><span class="mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="plot" d="M4 19V9m8 10V4m8 15v-7"/><path class="stamp" d="m3 13 6 6L21 5"/></svg></span>__NAME__</div><nav><a href="https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/__KEY__">GitHub ↗</a><button id="lang">RU</button></nav></header>
+<section class="intro"><div class="eyebrow" id="kicker"></div><h1 id="title"></h1><p id="subtitle"></p></section>
+<div id="cases" role="group"></div>
+<section class="panel">
+<div class="between"><span id="source" class="small"></span><span class="small" id="badge"></span></div>
+<div id="view"></div>
+</section>
+<div class="story" aria-live="polite"><h2 id="verdict"></h2><p id="why"></p></div>
+<details><summary id="how"></summary><p id="method"></p><pre id="cmd"></pre><a id="code" href="https://github.com/artemoffM8/automation-portfolio/blob/main/showcase/__KEY__/experiment.py"></a></details>
+<footer><span class="small" id="foot"></span><a href="https://github.com/artemoffM8">artemoffM8 ↗</a></footer>
+</main>
+<script>
+'use strict';
+const data=__DATA__,lab='__KEY__'==='agent-lab';
+const $=id=>document.getElementById(id);
+const query=new URLSearchParams(location.search);
+let ru=query.get('lang')==='ru'||(!query.has('lang')&&navigator.language.startsWith('ru'));
+const keys=Object.keys(data);
+let choice=keys.includes(query.get('case'))?query.get('case'):keys[0];
+const t=(en,other)=>ru?other:en;
+const put=(id,en,other)=>{$(id).textContent=t(en,other)};
+function elem(tag,cls='',text=''){
+ const e=document.createElement(tag);e.className=cls;e.textContent=text;return e;
+}
+function choose(key){
+ choice=key;render();
+ $('cases').children[keys.indexOf(key)].focus({preventScroll:true});
+}
+function control(key,label){
+ const b=elem('button','',label);
+ b.onclick=()=>choose(key);
+ return b;
+}
+function comparison(run){
+ const paired=choice!=='all';
+ put('source',paired?'SHARED TASKS':'ALL SCORED TASKS',paired?'ОБЩИЕ ЗАДАЧИ':'ВСЕ ОЦЕНЁННЫЕ ЗАДАЧИ');
+ put('badge','11 TASKS  /  17 RUNS','11 ЗАДАЧ  /  17 ПРОГОНОВ');
+ const panel=$('view'),pair=elem('div','pair');
+ for(const key of ['A','B']){
+  const s=run.summary[key],box=elem('article','agent'),nums=elem('div','numbers');
+  const pct=s.wins/s.n*100;
+  const cost=s.cents===null?t('unknown','неизвестны'):'$'+(s.cents/100).toFixed(2);
+  nums.append(elem('span','big',s.wins+' / '+s.n),elem('span','',Math.round(pct*10)/10+'%'));
+  const track=elem('div','track'),bar=elem('i');bar.style.width=pct+'%';track.append(bar);
+  box.append(elem('div','micro',t('AGENT ','АГЕНТ ')+key),nums,track,elem('div','micro',t('Cost · ','Затраты · ')+cost));
+  pair.append(box);
+ }
+ const matrix=elem('div','matrix'),legend=elem('div','legend');
+ const marks={pass:['✓','Pass','Успех'],fail:['×','Fail','Ошибка'],excluded:['/','Excluded','Исключено'],absent:['–','No run','Нет прогона'],unknown:['?','No verdict','Нет оценки']};
+ matrix.append(elem('b'));
+ for(const r of run.rows)matrix.append(elem('b','',r.task.slice(1)));
+ for(const key of ['A','B']){
+  matrix.append(elem('b','',key));
+  for(const row of run.rows){
+   const state=row[key],m=marks[state],box=elem('div','cell '+state,m[0]);
+   const title=key+' · '+row.task+' · '+t(m[1],m[2]);
+   box.title=title;box.setAttribute('aria-label',title);box.setAttribute('role','img');matrix.append(box);
+  }
+ }
+ for(const [state,m] of Object.entries(marks)){
+  if(run.rows.some(r=>r.A===state||r.B===state))legend.append(elem('span','',m[0]+' '+t(m[1],m[2])));
+ }
+ panel.append(pair,matrix,legend);
+ const winner=run.leader==='tie'?t('A tie','Ничья'):t('Higher rate for ','Выше доля успехов у ')+run.leader;
+ $('verdict').textContent=winner;
+ const notes={
+ all:['A has four extra wins on tasks B never attempted. Select “Same tasks” to compare the two agents on equal ground.','У A четыре дополнительные победы на задачах, которые B не выполнял. Выбери «Общие задачи», чтобы сравнить агентов на одном наборе.'],
+ paired:['B wins more often on the six shared tasks. The agents have exactly the same results as before. Only the set we count has changed.','На шести общих задачах чаще побеждает B. Результаты отдельных прогонов остались прежними. Изменился только набор для сравнения.'],
+ missing:['B’s verdict for task 03 is missing. Both results for that task leave the comparison. Five usable pairs remain.','Для B пропала оценка задачи 03. Убираем из сравнения обе попытки по этой задаче. Осталось пять полных пар.'],
+ cost:['A has no cost entry for task 02. We can still compare outcomes. A total cost would be misleading, so it stays unknown.','У A нет данных о стоимости задачи 02. Успехи по-прежнему можно сравнивать. Общая стоимость для A остаётся неизвестной.']};
+ put('why',...notes[choice]);
+}
+function orders(run){
+ const result=run.result,scope=run.scope;
+ put('source','PRINT SHOP  /  ORDERS','ТИПОГРАФИЯ  /  ЗАКАЗЫ');
+ put('badge','UNIT · CARDS','ЕДИНИЦА · ОТКРЫТКИ');
+ const area=elem('div','sheet'),table=elem('table'),head=elem('thead'),line=elem('tr'),body=elem('tbody');
+ for(const text of t(['ID','State','Boxes','Cards / box'],['ID','Статус','Коробок','Шт. в коробке']))line.append(elem('th','',text));
+ head.append(line);
+ for(const o of run.input){
+  const duplicate=run.input.filter(other=>other.ticket===o.ticket).length>1;
+  const row=elem('tr',duplicate?'issue':scope==='ready'&&o.status==='waiting'?'ignored':'');
+  for(const v of [o.ticket,o.status==='ready'?t('Ready','Готов'):t('Waiting','В очереди'),o.boxes,o.cards_per_box])row.append(elem('td','',v));
+  body.append(row);
+ }
+ table.append(head,body);
+ const summary=elem('div','summary');
+ const flag={draft:t('DRAFT','ЧЕРНОВИК'),ask:t('CLARIFY','УТОЧНИТЬ'),hold:t('ON HOLD','СТОП')}[result.decision];
+ const status=elem('div','tag',flag),value=elem('div'),detail=elem('p');
+ value.id='result';detail.id='detail';
+ summary.append(status,value,detail);
+ if(result.decision==='draft'){
+  value.textContent=result.cards+t(' cards',' открыток');
+  detail.textContent=scope==='all'?t('All orders included.','Учтены все заказы.'):t('Only orders ready to ship.','Только готовые к отправке заказы.');
+  summary.append(elem('div','math',result.subtotals.map(r=>r[1]).join(' + ')+' = '+result.cards));
+ }else if(result.decision==='ask'){
+  value.textContent=t('Which orders?','Какие заказы?');
+  detail.textContent=t('Should waiting orders count too?','Учитывать заказы в очереди?');
+  const actions=elem('div','actions');
+  actions.append(control('ready',t('Ready only','Только готовые')),control('all',t('Include all','Все заказы')));
+  summary.append(actions);
+ }else{
+  status.style.color='#ffb3a5';
+  value.textContent=run.printed===null?t('Repeated ID','Повтор ID'):t('Total mismatch','Итог не сходится');
+  detail.textContent=run.printed===null?t('P-17 appears with two different box counts.','У P-17 указано разное число коробок.'):t('The draft shows ','В черновике указано ')+run.printed+t(' cards for ready orders.',' открытка по готовым заказам.');
+ }
+ area.append(table,summary);$('view').append(area);
+ const notes={
+ ready:['Check the units','Проверь единицы','Each ready order has its own pack size. Multiply boxes by cards per box before adding the rows.','В каждом заказе своя фасовка. Сначала умножаем число коробок на количество открыток в коробке, затем складываем результаты.'],
+ all:['A different scope','Другой состав заказов','Including P-28 adds two boxes of 75 cards. The source rows stay the same.','Включение P-28 добавляет две коробки по 75 открыток. Исходные данные остались прежними.'],
+ ambiguous:['One missing detail','Нужна одна деталь','“How many cards?” has two valid answers here. Pick a scope above to produce a draft.','У вопроса «Сколько открыток?» здесь два верных ответа. Выбери, какие заказы учитывать.'],
+ duplicate:['Resolve the conflict','Проверь повтор','Counting both rows could inflate the result. Dropping one would silently choose a version. The draft stays blocked.','Сложив обе строки, можно завысить итог. Удалив одну, мы выбрали бы версию наугад. Черновик заблокирован.'],
+ mismatch:['One card too many','Одна лишняя открытка','The ready orders contain 3 × 40 and 5 × 12 cards. The proposed total differs by one, so the example withholds the draft.','В готовых заказах 3 × 40 и 5 × 12 открыток. Предложенный итог отличается на единицу, поэтому черновик заблокирован.']};
+ const note=notes[choice];put('verdict',note[0],note[1]);put('why',note[2],note[3]);
+}
+function render(){
+ document.documentElement.lang=ru?'ru':'en';put('lang','RU','EN');
+ put('kicker','PUBLIC EXERCISE  /  FICTIONAL DATA','УЧЕБНЫЙ ПРИМЕР  /  ВЫМЫШЛЕННЫЕ ДАННЫЕ');
+ if(lab){
+  put('title','Which agent did better?','Какой агент справился лучше?');
+  put('subtitle','Two fictional agents worked on different sets of tasks. Change which results count and watch the ranking.','Два вымышленных агента получили разные наборы задач. Измени условия сравнения и посмотри, кто выйдет вперёд.');
+ }else{
+  put('title','Can we trust this total?','Этому итогу можно верить?');
+  put('subtitle','A print shop needs a card count. Try an unclear request, a duplicate order or a draft with the wrong number.','Типографии нужно посчитать открытки. Попробуй неполный запрос, повтор заказа или черновик с неверной суммой.');
+ }
+ const names=lab?t(['All tasks','Same tasks','Missing verdict','Missing cost'],['Все задачи','Общие задачи','Нет оценки','Нет цены']):t(['Ready only','Unclear request','All orders','Duplicate ID','Wrong total'],['Только готовые','Неясный запрос','Все заказы','Повтор ID','Ошибка в итоге']);
+ $('cases').setAttribute('aria-label',t('Scenario','Сценарий'));$('cases').replaceChildren();$('view').replaceChildren();
+ keys.forEach((key,i)=>{
+  const b=control(key,names[i]);b.prepend(elem('span','','0'+(i+1)));b.setAttribute('aria-pressed',String(key===choice));$('cases').append(b);
+ });
+ if(lab)comparison(data[choice]);else orders(data[choice]);
+ put('how','Reproduce in Python','Повторить на Python');
+ put('method','This standalone teaching example displays fixed scenarios generated with Python. All inputs are invented. No live agent runs or external services are involved. Run the commands from this example’s folder.','Это самостоятельный учебный пример. Python заранее рассчитал сценарии на вымышленных данных. Здесь нет вызовов моделей или внешних сервисов. Выполни команды из папки примера.');
+ $('cmd').textContent='python3 experiment.py '+choice+'\npython3 -m unittest -v';
+ put('code','Read the example code ↗','Код учебного примера ↗');
+ put('foot','PYTHON  /  OFFLINE DEMO','PYTHON  /  АВТОНОМНОЕ ДЕМО');
+}
+$('lang').onclick=()=>{ru=!ru;render()};render();
+</script>
+</body></html>

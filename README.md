@@ -2,6 +2,26 @@
 
 [View the portfolio in English](https://artemoffm8.github.io/automation-portfolio/?lang=en) · [Открыть на русском](https://artemoffm8.github.io/automation-portfolio/?lang=ru) · [Three sample projects in PDF](Automation-Samples.pdf)
 
+## Two experiments in verification
+
+These self-contained Python examples use fictional data. Each includes an English and Russian viewer, runnable code and tests.
+
+### [Agent Reliability Lab](showcase/agent-lab/)
+
+Change the set of tasks and the winner changes. Remove one verdict and the two fictional agents tie.
+
+[Compare results](https://artemoffm8.github.io/automation-portfolio/showcase/agent-lab/?lang=en) · [На русском](https://artemoffm8.github.io/automation-portfolio/showcase/agent-lab/?lang=ru) · [Read the example](showcase/agent-lab/experiment.py)
+
+[![Agent A leads overall. B leads on the same six tasks.](showcase/agent-lab/results.svg)](showcase/agent-lab/)
+
+### [JARVIS](showcase/jarvis/)
+
+A print shop needs a card count. Decide whether to include waiting orders, then see how a conflicting order ID changes the decision.
+
+[Try the unclear request](https://artemoffm8.github.io/automation-portfolio/showcase/jarvis/?lang=en&case=ambiguous) · [На русском](https://artemoffm8.github.io/automation-portfolio/showcase/jarvis/?lang=ru&case=ambiguous) · [Read the example](showcase/jarvis/experiment.py)
+
+[![Draft, clarify or hold the print order.](showcase/jarvis/results.svg)](showcase/jarvis/)
+
 ## Replay Lab · Python and SQLite
 
 A worker saves an appointment and crashes before replying. Replay the same booking 100 times to see how one database constraint changes the outcome. The viewer shows recorded results from real SQLite runs.

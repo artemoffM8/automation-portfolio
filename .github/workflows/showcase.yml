@@ -1,0 +1,27 @@
+name: Verify public examples
+on:
+  push:
+    branches: [main]
+    paths: ['showcase/**', '.github/workflows/showcase.yml']
+  pull_request:
+    paths: ['showcase/**', '.github/workflows/showcase.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check both exercises
+        working-directory: showcase
+        run: |
+          python3 -m unittest discover -s agent-lab -v
+          python3 -m unittest discover -s jarvis -v
+      - name: Check that published diagrams and pages match the examples
+        working-directory: showcase
+        run: |
+          python3 build.py
+          git diff --exit-code -- agent-lab/results.svg agent-lab/index.html jarvis/results.svg jarvis/index.html
