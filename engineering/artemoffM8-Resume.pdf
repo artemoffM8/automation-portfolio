@@ -15,11 +15,11 @@ endobj
 endobj
 4 0 obj
 <<
-/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R ]
-/Contents 17 0 R
+/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R ]
+/Contents 22 0 R
 /MediaBox [ 0 0 595.2756 841.8898 ]
 /Resources <<
-/Font 18 0 R
+/Font 23 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -37,7 +37,7 @@ endobj
 /URI (https\072\057\057github\056com\057artemoffM8)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 437.8708 785.8898 557.2756 799.6898 ]
+/Rect [ 437.8708 789.8898 557.2756 803.6898 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -47,10 +47,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057github\056com\057artemoffM8\057automation\055portfolio\057issues\057new)
+/URI (https\072\057\057artemoffm8\056github\056io\057automation\055portfolio\057engineering\057)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 451.6756 767.8898 557.2756 780.8898 ]
+/Rect [ 463.7314 770.8898 557.2756 784.0898 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -60,10 +60,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057github\056com\057artemoffM8\057nami)
+/URI (https\072\057\057artemoffm8\056github\056io\057automation\055portfolio\057engineering\057\043avenue)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 50 521.8898 82.205 534.3898 ]
+/Rect [ 50 566.3898 97.519 578.8898 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -73,10 +73,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057github\056com\057artemoffM8\057nami\057blob\057main\057docs\057ENGINEERING\137CASE\137STUDY\056md)
+/URI (https\072\057\057github\056com\057artemoffM8\057Avenue\055Cinematic\055Studio)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 102.205 521.8898 185.083 534.3898 ]
+/Rect [ 117.519 566.3898 170.3105 578.8898 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -86,10 +86,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057github\056com\057artemoffM8\057nami\057blob\057main\057Packages\057NamiDomain\057Tests\057NamiDomainTests\057SessionJournalTests\056swift)
+/URI (https\072\057\057github\056com\057artemoffM8\057Avenue\055Cinematic\055Studio\057blob\057master\057Docs\057Engineering\056md\043verification)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 205.083 521.8898 261.0475 534.3898 ]
+/Rect [ 190.3105 566.3898 256.307 578.8898 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -99,10 +99,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057github\056com\057artemoffM8\057automation\055portfolio\057tree\057main\057replay)
+/URI (https\072\057\057github\056com\057artemoffM8\057Avenue\055Cinematic\055Studio\057actions\057runs\05751887960051)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 50 373.3898 101.737 385.8898 ]
+/Rect [ 276.307 566.3898 346.5215 578.8898 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -112,10 +112,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057github\056com\057artemoffM8\057automation\055portfolio\057blob\057main\057replay\057test\137replay\056py)
+/URI (https\072\057\057github\056com\057artemoffM8\057nami)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 121.737 373.3898 146.551 385.8898 ]
+/Rect [ 50 450.3898 82.205 462.8898 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -125,10 +125,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057github\056com\057artemoffM8\057automation\055portfolio\057tree\057main\057showcase\057agent\055lab)
+/URI (https\072\057\057github\056com\057artemoffM8\057nami\057blob\057main\057docs\057ENGINEERING\137CASE\137STUDY\056md)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 50 259.3898 143.9645 271.8898 ]
+/Rect [ 102.205 450.3898 185.083 462.8898 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -138,10 +138,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057github\056com\057artemoffM8\057automation\055portfolio\057tree\057main\057showcase\057jarvis)
+/URI (https\072\057\057github\056com\057artemoffM8\057nami\057blob\057main\057Packages\057NamiDomain\057Tests\057NamiDomainTests\057SessionJournalTests\056swift)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 163.9645 259.3898 198.2785 271.8898 ]
+/Rect [ 205.083 450.3898 261.0475 462.8898 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -151,10 +151,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057artemoffm8\056github\056io\057automation\055portfolio\057\077lang\075en)
+/URI (https\072\057\057artemoffm8\056github\056io\057automation\055portfolio\057replay\057\077lang\075en)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 50 180.8898 130.7785 193.3898 ]
+/Rect [ 50 348.8898 128.147 361.3898 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -164,10 +164,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057github\056com\057artemoffM8\057automation\055portfolio)
+/URI (https\072\057\057github\056com\057artemoffM8\057automation\055portfolio\057tree\057main\057replay)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 150.7785 180.8898 260.0665 193.3898 ]
+/Rect [ 148.147 348.8898 199.884 361.3898 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -177,30 +177,95 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057github\056com\057artemoffM8\057automation\055portfolio)
+/URI (https\072\057\057github\056com\057artemoffM8\057automation\055portfolio\057blob\057main\057replay\057test\137replay\056py)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 454.3241 23 557.2756 35.5 ]
+/Rect [ 219.884 348.8898 244.698 361.3898 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 17 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ]
-/Length 3211
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057artemoffM8\057automation\055portfolio\057tree\057main\057showcase\057agent\055lab)
 >>
-stream
-Gatm>?#uMq(4Gq\\5-&8;_EYcpj2QlhScbG,jXldg/f3Bh'=iB"_#IIolDEELpggR2)A6m&4jBqc9:>sW<r@p5;@Yo"2JhjGkWimKYi$CKR4]i2fQ/go>0H4#icIYL4<n?[i`mD^:lh4JAi'5il,mM_Z>?3nn8_j@pKDA1XF*2491H3^rJKsG2:]\1G^?]B#\Ad*>@a1D]XoM7C;AtI=QgC[1W_Th0t7]$1"e!rq0tEa3KP1`F_`l9>\aJEu'%@jPqY.4H?]te@sa`R68-O3?Tr3LQg5GicH&%=rLVCQfdISj$rg7ePDPP&2,kg7K-ukQZc:C)'!Gf<FcI9f8<$4Z>*uUD0l`Pa&W^nAj`QD&k[-g';$P]ZYj9D2%PZ5n^H77UXA@lgoC7Y(3!:@MFr[Ci#TV"#IToK3NVY,Xb'p<<g6%a.EXt?37E/p%U;B\F`:q6rs?-4K<8qAZpgBMnTb<&n^p*1jh37=Ub!GqY!M$X_Hu)Og5?3774.KMl>8*`OO\'O(X4u,Z!f((Di_CSW=nuofalQldPLA;Nt!n\_6Q47ZJ+<RWi1*&V^dC[fLfE/'\Wb.9f"U/Vc5'_[L`<FMeG?m`M3I7X.-05p!nEaEr5ZV/?R^\7L?YT"CB:i@JX=Hd"E>LL'+!"LhV$a5$Kt,:7am]aMZEZ5;#-*)o/T0>^gGh=%R>ECGV^d:\<(s.)\DsM#Y_A;qsH$[JB6P#1>Z?s1Ib-mr=Q:iP1^p`5kSU;Oqge71dnc9?]Hiccl+rMP"qeQc1])PbCJ10=X64ZSRp*$5,2JefjRhZ$l@'oT%f>cTWs?N3-g\d@p<.S=PY7g\6?.VZ#$<ltlRb*%+"?$[OJqT31>CS)CC<Ds5.IdGDrBqrU&)3Db=!S*d7C4!Ju,eClR:m>i?cp/pk`=JeLj\]EOLn>:4)SZ"sN@?"SlA6=pfdCn-as#OMY0o\IYNRS!?F'?^,85r*4HuJD1?J@gm8-4i6&.+NHitI4O8`Z"_'5cERLoiHUYjM=c^@rZm6,L<C!g+U6?=\EOb76q[pRQGTql/u+5pT!k[J`qFp*ar@+FAaN',=F)joLnAE7"L=+?foP!c-6,OF5TW)Ng^r+#YmVF+]N#e%D^A:1/M;_3\=J_qp5OP5GaK,DYAL>*fBo)ccE)<+uS-%GnZE9*=U#66'E@kZMWKMalY64%IX2OEH+hS!Fi7ZQU(['@mIVEl'k'81j/[Z4!Y*Xolqq^45]$XJ;DcX:k_nAK=uu+_BOAerHiloY)0<!bYU6&p:H2&5sk8ONW9R'/bT[<es5e3o,Y,&dA&lAtN-G>fsqr6_I[_&kY'fdClWrFkHOT,)-tIF!p1n`DKUFW3QXR^SBNCLc[F6K,iCg>&6Wen&0&1kqtHj3ZH.=0tfJrE]48?lV,M3<)%-hKW$WE,mhS[kJQR$$mYbuRq(7cRHeIcP.5dY%39f%eri#^r0T'H/p?+Gk*UMMnWj4/>YE+tXJHUoe*#-#b.]V*i^rd`d$o,e6Eo2sP1H[m!NVIBYd@@P(4"OZS.9IYN;qZI8t<eS6@EZ/E07i(23!")@ks0KNc:L\/<?3a=BftDd+0)SZgIW;16GZ[q^3$"UVod+/N\>>^@//p*Jnob?]#A>j=G6lKiL1B_L4R\"]G43s+oCMQ6nOXFXUgLL4\r>\lCd]0o=(#D1p;I9NC!P,;.B2m%tD-Q]Rfe]NL[DH,rHQ^XiZKD1,KYW.RVq]0]L4Fkn*GURN6%!*;*>k.jpOj?0l^C!/,(L:Rj$6i6j3SEQi!T'@ZcJ^mJ!G&_!K&(ZcPl1D\,::RXK<rUU^Zl44SR(sIU+^$Cd#!;KTT#sAU"P.$I/1UbU_VbCrR6JHqkU@fA+C'rjb6$]Z*S`:X'^D2*TjiltAc5_(bTM!AJ/6c-^<s`5:"n"6R;i*G_m?*n'>P,j6\s)<e`\6/.>.sKWFdQj&/sgpO::OR-T\(B<1FW%_%j4S1R)/Ng%V%[`2/p-pVe994,^<6AmFo(34,MS.j<YZ4E</H1H5EC2frK&1&$?s4m&2k0Fk_77WjWo[#U9hd&e)G=D2]K@@6Re0@3'-oatN:f9)_>E$gK3>:ag#j"!dCYDB\j`.qh?io??1BWQMaa@1m@*#$r-$!tUm7MCoiJq-NhHt2N[GVU1^Z.#<2*(u_SjqmgkiqBSAV9Y-Lk/BAtR>a7]/\e3-kpi`lUH7khq!QS9aA"9HP>E*k'2;qpSS/XGghN!(4+q)/$t\)br=b`8P('!;&nAjpOtAbK1;4j3*Att'I47Kke61m+U^CZZ#tZ6k2-l./U<\W#"j!LfbsR2&X,>-fJ-V\s'<Pq*CJ<2ST@08j@_eA-fk[isS4e[%!iWL%ekoM/R6P^sX')9M6d[`ZnM4g(nV=()>Qpin4Ad5i,UWr;I,?E8/\?NNl3nqSqu/%9-kO@*IB#Oh$*=9^Z3-KaI:ljH.$2pT;LkHtZfGnMWhRgi+PVfJY<GDW(b&o^Ru@+_b`:KI$]H0%NB*iWA8An5B\LX-M\G//`\@1ekg#aa]Wl55/WCYeq[TOc3?k'kKCX/9Q]XUfZM:"4NXHm.d#bt,VlroE)Yt]O,7B5#b1=7#SjM2&A+(Y2IpSeb;j5R%`$:9$'/SMo;3X'ZHI43f0RA8cFKMtg:s4QG8`(4/-qoip>XA4rrcE2kQ`K;9aC,i>^!*/AoJ2'InM8"J*G2R!*Ht?S1;ifL0FKnSbb/LZbckZF=bqEm@G=Rp?]\F3UW\Unp^Z"8ONUKq2EJ*.Y0"XK2UE@?GB4op)]nq1BVMaZfND&Yb[0b6^;j&JV.F_NTCkYC%cqSJG4D+*p[KjM?/=R\?"e*#JF%iJ@7&WsS)edk6$e9[d@=_qF"%SC0lnssF]tt%H1")0Y-6b*'&2;/&;Fn\G&1CW2Z=#!GO4t;[(ClCZtof*fmFL(RWpMCjG2\Eb^T7\Qit^cYHKQCrc*@3E<E7k?f0YOqFXjgqWSM'Cu%e=o_V(Sh@mX)d:9]$"1Uq1S*e.p1VRMA+@n)J5pj?d0ZT8m;"'FW_!HFR4;Z&`'2OWK(R^pXc;Rg"_dVk0!jTO'@hXtnThQ_,cB&j0iadl5`r958mjMa>do5=KfVY%V,KYE%:+X_RnTL9?1g63q@fto(")"b]i0//3QfS'IQI2s)pscL'oJskKq4!e?7)f=&`@31P5aO7p#V=G;]T$[t@fFWpfGSnb!h]*g^tIW3S3fR~>
-endstream
+/Border [ 0 0 0 ]
+/Rect [ 50 267.3898 143.9645 279.8898 ]
+/Subtype /Link
+/Type /Annot
+>>
 endobj
 18 0 obj
 <<
-/F1 19 0 R
-/F2 20 0 R
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057artemoffM8\057automation\055portfolio\057tree\057main\057showcase\057jarvis)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 163.9645 267.3898 198.2785 279.8898 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 19 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057artemoffm8\056github\056io\057automation\055portfolio\057\077lang\075en)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 50 185.8898 130.7785 198.3898 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+20 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057artemoffM8\057automation\055portfolio)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 150.7785 185.8898 260.0665 198.3898 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+21 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057artemoffM8\057automation\055portfolio\057issues\057new)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 446.9426 23 557.2756 35.5 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+22 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 3454
+>>
+stream
+Gatm>?$Deu&q0MXW2J>)3P>QKpj.$%:ZB=7GiPBcH)3go-DmK'O*3Y#I]`eZdI)#.a%Xe26<L(bU3,_$^`aZs*;),@'"qT!S)53+(bOA#E/W39RP'q>2Hei*r6Qh7`D78rfCrnd[i`m&E^L0S`sT^4Ub-ju@'RN=a1e']cR^#f\4;k&4WAeblc`@QB5112Xs<+O0t<hhrD!k61B`9\=^,e.hf72&D7Nu&%f\o>n$N#c36'@U@p>X1'!ie^WI9e@_na8C&K>AnbF2/;ZBB8*k/7Sb'FTh`:,,Gr:L'[lUhfrI[j,n!*]N+LE;QdQ\.4:<g_'9lEL.D,<*=32]<Z2&AY,/7iuUoYIAFGM4]5n(&S$'MOmPQb=SHJ<YBpV'Gl3,=c3X6S>W315-"t(hoS2T'+^6nt$f*p'S$F_Kn?]+Q32^tjC[iX0POl+gSH"IID3h*,NK`7<.5"N@jR:p-VQB!#/8/=S>DgON8*__`P";pVXJdSqGMB"VI7m:m*fI2"X[S:ShJYg<d&)2XHNf34G?@00=<g4LW^KbQiBIK(WT&4KC:0]DIcLS)G9UomMT5[#i2WoC[nmls8"nk%7jtj5f9[;sbBJ("p%OM\h4!ZL%Wf:5XH:&S.t>/PMn"X0Ip`pS#Wlfkkioh1f]:`4o0!3Cq-Fc;TF6G/2K#gRDOWQ/8elk+*),uWo6;OOj9.ZDk<Am7malr/'"8n)kAha.jF(R0mrk<Yr;J79361-iho`AuJS#Pf8"WOr`Z6QPhi4^.\ZER.[M:OpWVl.<+Vp&d?iC5<a*)KXEOP<9Z0l\lk](uo2-@oV&(`^%:ZH-\ZbcLb:<pl4p&+on)F)34S?79(AS6NU]mabL7pPFQ#_nNrIl*lj&b=hb+q[72?UX^nR`_0Lr`b_+PmD\co-`o]nUQVj!7pU^GpB==`qHUskXne^FPi"sFVSi6Yl!P-ih'PcYtonr$uXj5W@1@9OAp,F7Cc\I<)Zs&3Jh#-<L?UHjk/d4#mn-IUZm5#[7JflE_XeJcr(?F>P_UA$#fFF8:J/GL[_T4Mjr[:q\GfYQQ92R&-,)P%'QA.$_UpUJ(7aF_TV)-2[qDZ=\2idgLb]pq]37sr"T$eiFNtSk@,[!HTVjP&_].BkQ'Wi<E[rCH6kuZltRf#69U+dTi<J:mXf<1eldU_b&`Y.ndXS2_fJLZW#?n`Sib$+0GsQ*>$uN1#4W2k"LKdn1*jB>\e>OTO>a=rF8VTLBNLJV&R6fne[18#)BM/>.E4J-V*n>hdBS]W3/Q"C7YE^Gr(&89fVqJ4)$ksb&d=Ta6t=R7b3LG-5l\MT"5n#d-.mhDVa;BjBUhh*>HVI_F!6OM3<SP%gIcIQaN1JZ"reR,gCf^lbRS4dbC[R!J[L\P8jZPFoBFU%4.=T"?1(o<KYeGi/#@n($IVbcS:A9<KPMq?,o^L'#ma+^*X'Dl8gPVZ\6<tmoj-@k$i9I($#cBUllL3q_SKa[5WF#4e&"D[%;+4?MS&QVrlUc;#C/HI%N]+`39[fem,S$Fm3iq_lZ4em`sh.F`L3Ab5-<"59'U"%,6f<_CW)B+]CrGCnm5RRiH%PDRREZ^^f"n$-!i8ep).o_^WE@oUuJiHVM]@0<0:3aT$PaK[W,4%<MC8Z?@]9!4tGAKItVKsgKts&&qJ;+[A:B5\Z$-)E)o7;U:Q1'CJ)aDc>^-=RT$TqEpZ7FE:CkH/+CX->!]WWLsg]$B(YldC9ZPb'G&(`Xh^(N#-FQQ7RW7141(]T'b'DL72-8la76kngE$4+.cW!Y)R<[G;)Wh>m7K?E*]_cE;T92ACe;1nb+"Pge:DKsj#pT<2$P`2SC2F.Q)`!HF2ns7TjM^E#m<GpTmbr_d7jmDg.S)fUEJ^Q*:&FLjIU$1K2uFj#n?\nCn%sl!r(Kf'`8#`^cc=$%j?0%a\DNB0(%AF2$9CPQVl*,jNMB]@"V-<<8!s,'3lCCXVl)mMOfu:LGAILg9hH!5pH)aAb4iqZ`d'7**MD8k]OO9anKXThFeXq]4@f2$`Sk8rcIG.`e3XT^[%s5$[SF&+5.I#/,"JLCBe5,BOmuJDMJHGR+m`u_7FIrk0V^Wi\8*]$773(?;FKRa'jp@li*(^4Ph1,N[`Vb4r[qaL4bhe)KJhO&!5A8Q["K'&nT-\nQtmlqBs!ljY6p$.HK:l@?HB\,cOCBndikEqE.[e-dIJS(bjWaF!gC;Uu,_R7$pqZh$p\f<Bg%f5:%76pdih-QNJL&g`PemX\oTRp9JXWp$U<Tliul'$+g4&8A]9&kp3@b7SN&1'fC;bJ)sFgYT'g!,jZ^h"PUHY,RKP+4*8\;_M7`o@`nA'k98B\e37H+ZrJFNqG:`Y"fn(@^roZ'S9Br<ku4)$7M&2^.]u2^JP,7Yfs]-e/L>K0>\VG?X5d9e,Tnu)?I`s[FtZC+/rt`J^;E;,D(p.H0$!M=RL/ZX`srDn$`BSdh"Umui/D31c\.KB]epJdnjQ^+3P^9K`jt3Sc!`qdAQ!T;nabrB:'Ti^B_?V8j]U'o[pS@Zq:BOdZdkjW/!N&21@pUV50!Kp2Q<ufZVZc[q`)o.<0VQ;Q-U^!,`;a;6E8HZ1pfsi)YuL`)92DPrfi)/4Ut!gR7*7cco+Hdhs\p;-4,[_B-SSSnF@[,?rfK-i"c(95rfd^^YXM;jo80U]3%Wn=Y5SD1t8hHQ=ap/U`4(.qS&7C3,eq@%VViBf2Zf6Z_9hQpc<V2@ps&@#%WFu<9IUc-(0@81U9\[Rkg<=MDHm+OrcNU^_'Ne/'BCG=NS;C*3%Sbo2O<'RGHI-qo\0'7/@kHc?<B!JT8=e]#A!kXN];"W>t>0OcN_Xmrd.F&*?Qu:U^8o]]pS*P/J8B/-lbo^65oA2pR3AD,Y>a2\O/;4hl`Q5i7"nZC9!MP159KkN`:Wgck2$Oe.pk<>kGIR!548)=t9(enp&2FIsa"4he\j'AY7DVn/?P=6jb[2X"kf5G0$>[pa\;H=G)Y/:H(%&!C.l\8.e)Ab!I#XeU\YaV'r=],/dn>$LVNX6$CeJXWCYb&Sp$@UE`(W#)hdj#]k;W:M9Pk'sSN^tdt:,":3Y-KCU=QVc\C!,.(66\_ag>Y(A1AU?bSlU8m85aY',S9!d#kf*pW/Wa5l$KOD%IBTCb:R_a:D_fi>%-bShhX9r0s.2nKhB>9i$Et-=rX3*uqp>EK)1q;Iikq+`Mt:_qrH*11rSh`*U^TEagdUt.aHC`8A7ckX`^nCk%/4)KE`_)14T:t@_f;I9,lRH@7[_-CFlpn(XNi`L=Qd;6HQSJ<Am+'.4R1+HA+)^DHqc=pC?AfIpGH%1l]VJhA`cEWVW_@U/7`UjBiJkOG65b'/a,8H^3:Y!/AQg\(!'*t.I\&0.3!rPk17>5g(ZcpkKi^Z'G'#WDV>iB7DDig"m#(BFkdY0NH=!73+b07OX^A0ZrC[e*iJCFdiGr]m\$o$!HJ1kMZ~>
+endstream
+endobj
+23 0 obj
+<<
+/F1 24 0 R
+/F2 25 0 R
+>>
+endobj
+24 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -209,7 +274,7 @@ endobj
 /Type /Font
 >>
 endobj
-20 0 obj
+25 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -218,42 +283,47 @@ endobj
 /Type /Font
 >>
 endobj
-21 0 obj
+26 0 obj
 <<
-/Title (artemoffM8 \174 Software Engineer)
+/Title (artemoffM8 \174 Software Engineer \174 Swift \046 Python)
 /Author (artemoffM8)
 >>
 endobj
 xref
-0 22
+0 27
 0000000001 65535 f 
 0000000000 00001 f 
 0000000015 00000 n 
 0000000074 00000 n 
 0000000123 00000 n 
-0000000415 00000 n 
-0000000611 00000 n 
-0000000851 00000 n 
-0000001047 00000 n 
-0000001311 00000 n 
-0000001616 00000 n 
-0000001859 00000 n 
-0000002131 00000 n 
-0000002393 00000 n 
-0000002655 00000 n 
-0000002890 00000 n 
-0000003114 00000 n 
-0000003328 00000 n 
-0000006632 00000 n 
-0000006676 00000 n 
-0000006784 00000 n 
-0000006897 00000 n 
+0000000450 00000 n 
+0000000646 00000 n 
+0000000887 00000 n 
+0000001130 00000 n 
+0000001358 00000 n 
+0000001649 00000 n 
+0000001912 00000 n 
+0000002109 00000 n 
+0000002374 00000 n 
+0000002680 00000 n 
+0000002924 00000 n 
+0000003172 00000 n 
+0000003444 00000 n 
+0000003706 00000 n 
+0000003968 00000 n 
+0000004203 00000 n 
+0000004427 00000 n 
+0000004658 00000 n 
+0000008205 00000 n 
+0000008249 00000 n 
+0000008357 00000 n 
+0000008470 00000 n 
 trailer
 <<
-/Size 22
+/Size 27
 /Root 3 0 R
-/Info 21 0 R
+/Info 26 0 R
 >>
 startxref
-6983
+8579
 %%EOF
