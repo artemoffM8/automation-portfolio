@@ -6,6 +6,13 @@ import runpy
 ROOT = Path(__file__).resolve().parent
 CASES = {"agent-lab": ("all", "paired", "missing", "cost"),
          "jarvis": ("ready", "ambiguous", "all", "duplicate", "mismatch")}
+# Description and image text for link previews.
+PREVIEWS = {
+    "agent-lab": ("Compare two fictional agents on all tasks, then only on the tasks both attempted. The leader changes.",
+                  "Agent A leads overall, 7 of 10 to 4 of 7. Agent B leads on the same six tasks, 4 to 3."),
+    "jarvis": ("A print shop needs a card count. Decide when to draft the order, ask a question or put it on hold.",
+               "Three outcomes for a print order: draft, ask or hold."),
+}
 
 
 def chart(key, data):
@@ -56,6 +63,8 @@ def build():
         data = {s: run(s) for s in scenarios}
         name = "Agent Reliability Lab" if key == "agent-lab" else "JARVIS"
         text = template.replace("__NAME__", name).replace("__KEY__", key)
+        description, alt = PREVIEWS[key]
+        text = text.replace("__DESC__", description).replace("__ALT__", alt)
         payload = json.dumps(data, separators=(",", ":")).replace("<", r"\u003c")
         text = text.replace("__DATA__", payload)
         (folder / "index.html").write_bytes(text.encode())
