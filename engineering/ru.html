@@ -25,7 +25,7 @@
 <body>
 <header>
 <a class="brand" href="https://github.com/artemoffM8"><img width="33" height="28" alt="" src="../assets/mark.svg">artemoffM8</a>
-<nav aria-label="Навигация"><a href="#avenue" class="optional">Avenue</a><a href="#nami" class="optional">NAMI</a><a href="#replay" class="optional">Replay Lab</a><a href="#contact">Связь</a><a lang="en" hreflang="en" href="index.html">English</a><a class="cv" href="artemoffM8-Resume.pdf">Резюме <span>EN</span> ↓</a></nav>
+<nav aria-label="Навигация"><a href="#avenue" class="optional">Avenue</a><a href="#nami" class="optional">NAMI</a><a href="#replay" class="optional">Replay Lab</a><a href="#radar" class="optional">AI Radar</a><a href="#contact">Связь</a><a lang="en" hreflang="en" href="index.html">English</a><a class="cv" href="artemoffM8-Resume.pdf">Резюме <span>EN</span> ↓</a></nav>
 </header>
 <main>
 <section class="lead" id="avenue">
@@ -65,8 +65,8 @@
 <details class="details"><summary>Почему для тренировки мало 81 цифры</summary>
 <p>Ранее игрок мог исключить кандидата. Если восстановить поле только по цифрам, этот вариант вернётся и изменит следующую подсказку. Поэтому тренировка учитывает и предыдущие исключения. <a href="https://github.com/artemoffM8/nami/blob/main/Packages/NamiDomain/Tests/NamiDomainTests/DojoTests.swift">Посмотреть тесты</a>.</p></details>
 </div><a class="preview" href="https://github.com/artemoffM8/nami" aria-label="Подробнее о NAMI для iOS">
-<img loading="lazy" src="https://raw.githubusercontent.com/artemoffM8/nami/main/docs/screenshots/02-board.png" width="368" height="800" alt="Игровое поле NAMI">
-<img loading="lazy" src="https://raw.githubusercontent.com/artemoffM8/nami/main/docs/screenshots/03-hint.png" width="368" height="800" alt="Пошаговая подсказка NAMI">
+<img loading="lazy" src="https://raw.githubusercontent.com/artemoffM8/nami/main/docs/screenshots/ru/02-board.png" width="368" height="800" alt="Игровое поле NAMI">
+<img loading="lazy" src="https://raw.githubusercontent.com/artemoffM8/nami/main/docs/screenshots/ru/03-hint.png" width="368" height="800" alt="Пошаговая подсказка NAMI">
 </a>
 </section>
 <section class="feature" id="replay">
@@ -78,6 +78,20 @@
 <div class="result">Простая вставка <b>100</b></div><div class="track"></div>
 <div class="result">Уникальный ID события <b>1</b></div><div class="track one"></div>
 <p>Для каждого варианта использована отдельная база SQLite. Проверка охватывает только сохранение записи.</p></figure>
+</section>
+<section class="feature" id="radar">
+<div><div class="kicker">Python · GitHub Pages · Telegram</div><h2>AI Radar</h2>
+<p>Живая страница о 12 проектах на GitHub и каталоге моделей OpenRouter. Программа на Python собирает данные раз в шесть часов. Если источник не ответил, на странице остаются последние известные числа с их датой.</p>
+<div class="links"><a href="https://artemoffm8.github.io/ai-radar/">Открыть страницу →</a><a href="https://github.com/artemoffM8/ai-radar">Код и тесты</a></div>
+<div class="stats">
+<div><b>12</b><span>проектов на GitHub</span></div>
+<div><b>6 ч</b><span>между обновлениями</span></div>
+<div><b>0</b><span>сторонних библиотек</span></div>
+</div>
+<details class="details"><summary>Почему обошлось без базы данных</summary>
+<p>Наблюдения хранятся в файле JSON рядом со страницей. Если ветка изменилась во время записи, программа перечитывает её, добавляет своё наблюдение и пробует снова. Force-push не используется. <a href="https://github.com/artemoffM8/ai-radar/blob/main/tests/test_history.py">Посмотреть тесты</a>.</p></details></div>
+<figure class="shot"><a href="https://artemoffm8.github.io/ai-radar/"><img loading="lazy" src="https://raw.githubusercontent.com/artemoffM8/ai-radar/main/docs/page-dark.png" width="1400" height="973" alt="Страница AI Radar: звёзды, последний релиз и график для двух проектов"></a>
+<figcaption class="credit">Снимок страницы от 27.12.2026.</figcaption></figure>
 </section>
 <section id="decisions"><div class="kicker">Python · Вымышленные данные</div>
 <h2>Проверка результата</h2>

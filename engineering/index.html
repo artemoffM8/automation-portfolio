@@ -25,7 +25,7 @@
 <body>
 <header>
 <a class="brand" href="https://github.com/artemoffM8"><img width="33" height="28" alt="" src="../assets/mark.svg">artemoffM8</a>
-<nav aria-label="Navigation"><a href="#avenue" class="optional">Avenue</a><a href="#nami" class="optional">NAMI</a><a href="#replay" class="optional">Replay Lab</a><a href="#contact">Contact</a><a lang="ru" hreflang="ru" href="ru.html">Русский</a><a class="cv" href="artemoffM8-Resume.pdf">Résumé <span>PDF</span> ↓</a></nav>
+<nav aria-label="Navigation"><a href="#avenue" class="optional">Avenue</a><a href="#nami" class="optional">NAMI</a><a href="#replay" class="optional">Replay Lab</a><a href="#radar" class="optional">AI Radar</a><a href="#contact">Contact</a><a lang="ru" hreflang="ru" href="ru.html">Русский</a><a class="cv" href="artemoffM8-Resume.pdf">Résumé <span>PDF</span> ↓</a></nav>
 </header>
 <main>
 <section class="lead" id="avenue">
@@ -78,6 +78,20 @@
 <div class="result">Plain insert <b>100</b></div><div class="track"></div>
 <div class="result">Unique event ID <b>1</b></div><div class="track one"></div>
 <p>One local SQLite database per policy. The experiment covers the booking record only.</p></figure>
+</section>
+<section class="feature" id="radar">
+<div><div class="kicker">Python · GitHub Pages · Telegram</div><h2>AI Radar</h2>
+<p>A live page that follows 12 projects on GitHub and the model catalog on OpenRouter. A Python program collects the data every six hours. When a source is down, the page keeps the last known numbers and their date.</p>
+<div class="links"><a href="https://artemoffm8.github.io/ai-radar/">Open the live page →</a><a href="https://github.com/artemoffM8/ai-radar">Code and tests</a></div>
+<div class="stats">
+<div><b>12</b><span>projects on GitHub</span></div>
+<div><b>6 h</b><span>between updates</span></div>
+<div><b>0</b><span>third-party packages</span></div>
+</div>
+<details class="details"><summary>Why it needs no database</summary>
+<p>Observations are stored in a JSON file next to the page. If the branch changes during a write, the program reads it again, adds its own observation and retries. It never force-pushes. <a href="https://github.com/artemoffM8/ai-radar/blob/main/tests/test_history.py">See the tests</a>.</p></details></div>
+<figure class="shot"><a href="https://artemoffm8.github.io/ai-radar/"><img loading="lazy" src="https://raw.githubusercontent.com/artemoffM8/ai-radar/main/docs/page-dark.png" width="1400" height="973" alt="AI Radar page with stars, the latest release and a chart for two projects"></a>
+<figcaption class="credit">The page itself is in Russian.</figcaption></figure>
 </section>
 <section id="decisions"><div class="kicker">Python · Synthetic data</div>
 <h2>Checking an answer</h2>
