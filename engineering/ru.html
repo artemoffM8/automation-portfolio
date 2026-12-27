@@ -4,35 +4,124 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="Создаю приложения для Mac и iPhone на Swift. На Python проверяю восстановление после сбоев. В портфолио — полёт над маршрутом вокруг Монблана.">
+<meta name="description" content="Посмотрите пролёт спутника по диску Луны в ORBIT Observatory. Попробуйте поиск по траектории в OrbitTrace. Другие проекты — приложения для Mac и iPhone, эксперименты на Python.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://raw.githubusercontent.com; media-src 'self'; style-src 'self'; font-src 'self'; form-action 'none'; base-uri 'none'">
 <title>artemoffM8 · Разработчик · Swift и Python</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="artemoffM8">
-<meta property="og:title" content="Приложения для Mac и iPhone · artemoffM8">
-<meta property="og:description" content="Создаю приложения для Mac и iPhone на Swift. На Python проверяю восстановление после сбоев. В портфолио — полёт над маршрутом вокруг Монблана.">
+<meta property="og:title" content="ORBIT Observatory и OrbitTrace · artemoffM8">
+<meta property="og:description" content="Посмотрите пролёт спутника по диску Луны в ORBIT Observatory. Попробуйте поиск по траектории в OrbitTrace. Другие проекты — приложения для Mac и iPhone, эксперименты на Python.">
 <meta property="og:url" content="https://artemoffm8.github.io/automation-portfolio/engineering/ru.html">
-<meta property="og:image" content="https://artemoffm8.github.io/automation-portfolio/engineering/preview-ru.jpg">
+<meta property="og:image" content="https://artemoffm8.github.io/automation-portfolio/engineering/orbit-share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="GPS-маршрут на трёхмерном рельефе в Avenue Cinematic Studio">
+<meta property="og:image:alt" content="Смоделированный пролёт спутника по диску Луны над Шамони в ORBIT Observatory">
 <meta property="og:locale" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="index.html">
 <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="work.css">
+<link rel="stylesheet" href="work.css?v=orbit1">
 </head>
 <body>
 <header>
 <a class="brand" href="https://github.com/artemoffM8"><img width="33" height="28" alt="" src="../assets/mark.svg">artemoffM8</a>
-<nav aria-label="Навигация"><a href="#avenue" class="optional">Avenue</a><a href="#nami" class="optional">NAMI</a><a href="#replay" class="optional">Replay Lab</a><a href="#radar" class="optional">AI Radar</a><a href="#contact">Связь</a><a lang="en" hreflang="en" href="index.html">English</a><a class="cv" href="artemoffM8-Resume.pdf">Резюме <span>EN</span> ↓</a></nav>
+<nav aria-label="Навигация"><a href="#orbit" class="optional">ORBIT</a><a href="#orbittrace" class="optional">OrbitTrace</a><a href="#avenue" class="optional">Avenue</a><a href="#nami" class="optional">NAMI</a><a href="#replay" class="optional">Replay Lab</a><a href="#radar" class="optional">AI Radar</a><a href="#contact">Связь</a><a lang="en" hreflang="en" href="index.html">English</a><a class="cv" href="artemoffM8-Resume.pdf?v=orbit1">Резюме <span>EN</span> ↓</a></nav>
 </header>
 <main>
-<section class="lead" id="avenue">
+<section class="lead" id="orbit" aria-labelledby="orbit-heading">
 <div class="intro">
 <div class="leadtext">
 <div class="kicker">Разработчик ПО &nbsp; / &nbsp; Swift + Python</div>
-<h1>Avenue <span>Cinematic Studio</span></h1>
+<h1 id="orbit-heading">ORBIT <span>Observatory</span></h1>
+<p>Что за огонёк пролетел над горами? Нарисуйте его путь, и ORBIT подберёт спутники. В моём приложении для Mac можно повторить пролёт, подняться на орбиту и спланировать наблюдения без интернета.</p>
+<div class="links"><a class="button" href="#orbittrace">Демо поиска ↓</a><a href="https://github.com/artemoffM8/ORBIT-Observatory">GitHub ↗</a><a href="https://github.com/artemoffM8/ORBIT-Observatory/releases/tag/v1.0.0">Для Mac ↗</a></div>
+<p class="platform">SwiftUI · Metal · macOS 14+ · Apple silicon</p>
+</div>
+<figure class="film orbit-film">
+<video controls playsinline preload="none" width="1280" height="720" poster="orbit.webp" aria-label="Четыре события в симуляции неба над Шамони, от сближения спутников до восхода Луны. Видео без звука." aria-describedby="orbit-note">
+<source src="orbit.mp4" type="video/mp4">
+<track kind="captions" label="Русский" srclang="ru" src="orbit.ru.vtt">
+<a href="https://github.com/artemoffM8/ORBIT-Observatory/releases/download/v1.0.0/ORBIT-Observatory.mp4">Смотреть ролик</a></video>
+<figcaption id="orbit-note"><div class="filmhead"><strong>Ночь в Шамони</strong><span>00:24 · Без звука · <a href="https://github.com/artemoffM8/ORBIT-Observatory/releases/download/v1.0.0/ORBIT-Observatory.mp4">1080p ↓</a></span></div>
+<div class="credit">Симуляция · USSPACECOM / CelesTrak · NASA GSFC / ASU · <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/credits/Credits.txt">Источники</a></div></figcaption>
+</figure>
+</div>
+<div class="proof">
+<div><strong>1 536</strong><span>спутников в суточной симуляции</span></div>
+<div><strong>37</strong><a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md#other-checks">тестов XCTest пройдено ↗</a></div>
+<div><strong>630</strong><span>переходов между сценами проверено</span></div>
+<details><summary>О версии 1.0.0</summary>
+<p>Проверил 273 окна наблюдений в 13 точках. Исходники приложения закрыты. У сборки подпись ad hoc. Нотаризации Apple нет. macOS может заблокировать запуск. <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md">Отчёт о проверке</a></p></details>
+</div>
+</section>
+<section id="orbittrace" class="feature trace" aria-labelledby="trace-heading">
+<div class="trace-info">
+<div class="kicker">Swift Package &nbsp; / &nbsp; C++17 · SGP4</div>
+<h2 id="trace-heading">OrbitTrace</h2>
+<p>Я вынес поиск из ORBIT в открытый пакет Swift. Алгоритм равномерно распределяет 17 точек по нарисованной линии и сравнивает их с расчётными траекториями спутников.</p>
+<p><strong>У TanDEM-X и TerraSAR-X почти одинаковый путь по небу. Линия в примере принадлежит TanDEM-X. Уберите его из каталога и сравните ответы.</strong></p>
+<div class="links"><a href="https://github.com/artemoffM8/OrbitTrace">Код на GitHub ↗</a><a href="https://github.com/artemoffM8/OrbitTrace#try-it">Запустить тесты</a><a href="https://github.com/artemoffM8/OrbitTrace#results-on-simulated-lines">Результаты</a></div>
+</div>
+<fieldset class="experiment">
+<legend class="sr">Сравнение сохранённых результатов для одного смоделированного пролёта</legend>
+<div class="sample"><span>Шамони · № 887</span><span>Симуляция</span></div>
+<input class="sr" type="radio" name="catalog" id="complete" checked>
+<label for="complete">Полный каталог</label>
+<input class="sr" type="radio" name="catalog" id="removed">
+<label for="removed">Без TanDEM-X</label>
+<div class="scope">
+<svg class="skyplot" viewBox="0 0 480 192" role="img" aria-label="11 точек смоделированной линии почти совпадают с обеими траекториями. По горизонтали показан азимут, по вертикали — высота над горизонтом.">
+<g class="gridlines">
+<path d="M50 14V158"/><text x="50" y="180" text-anchor="middle">210°</text>
+<path d="M152 14V158"/><text x="152" y="180" text-anchor="middle">235°</text>
+<path d="M254 14V158"/><text x="254" y="180" text-anchor="middle">260°</text>
+<path d="M356 14V158"/><text x="356" y="180" text-anchor="middle">285°</text>
+<path d="M458 14V158"/><text x="458" y="180" text-anchor="middle">310°</text>
+<path d="M40 158H468"/><text x="31" y="162" text-anchor="end">45°</text>
+<path d="M40 113H468"/><text x="31" y="117" text-anchor="end">50°</text>
+<path d="M40 68H468"/><text x="31" y="72" text-anchor="end">55°</text>
+<path d="M40 23H468"/><text x="31" y="27" text-anchor="end">60°</text>
+</g>
+<polyline class="sketch" points="48.52,141.83 51.22,141.83 53.59,138.95 61.47,129.80 82.54,111.23 121.83,83.12 180.57,51.57 255.96,31.05 336.26,39.43 404.57,82.59 456.42,149.18"/>
+<polyline class="orbit-path tandem" points="50.24,143.35 52.78,139.97 55.39,136.58 58.06,133.20 60.80,129.81 63.61,126.44 66.49,123.07 69.44,119.71 72.46,116.36 75.56,113.03 78.74,109.72 82.00,106.42 85.34,103.15 88.76,99.91 92.27,96.70 95.86,93.52 99.55,90.38 103.32,87.28 107.18,84.23 111.13,81.22 115.17,78.27 119.31,75.38 123.54,72.55 127.87,69.78 132.29,67.08 136.80,64.46 141.41,61.91 146.11,59.46 150.90,57.08 155.79,54.81 160.76,52.62 165.82,50.55 170.97,48.57 176.20,46.71 181.50,44.96 186.88,43.34 192.33,41.83 197.85,40.45 203.43,39.20 209.06,38.08 214.74,37.10 220.47,36.26 226.23,35.56 232.02,35.00 237.84,34.58 243.68,34.31 249.52,34.19 255.37,34.21 261.21,34.37 267.04,34.68 272.85,35.14 278.63,35.74 284.38,36.48 290.09,37.36 295.76,38.38 301.37,39.53 306.92,40.81 312.42,42.23 317.84,43.76 323.20,45.42 328.47,47.20 333.67,49.09 338.79,51.09 343.82,53.19 348.76,55.39 353.61,57.69 358.37,60.08 363.04,62.55 367.61,65.11 372.09,67.75 376.48,70.46 380.77,73.23 384.97,76.07 389.07,78.97 393.08,81.93 397.00,84.94 400.83,87.99 404.57,91.09 408.22,94.23 411.78,97.41 415.26,100.61 418.65,103.85 421.96,107.11 425.19,110.40 428.34,113.70 431.41,117.02 434.41,120.36 437.34,123.71 440.19,127.06 442.98,130.43 445.69,133.79 448.34,137.16 450.93,140.53 453.45,143.90 455.91,147.27"/>
+<polyline class="orbit-path terra" points="50.45,143.07 53.00,139.69 55.61,136.30 58.29,132.92 61.03,129.54 63.84,126.16 66.73,122.79 69.68,119.44 72.71,116.09 75.82,112.76 79.00,109.45 82.27,106.16 85.61,102.90 89.04,99.66 92.55,96.45 96.15,93.28 99.84,90.14 103.62,87.05 107.48,84.00 111.44,81.00 115.49,78.05 119.63,75.16 123.87,72.34 128.20,69.57 132.63,66.88 137.15,64.27 141.76,61.73 146.47,59.28 151.27,56.92 156.16,54.65 161.14,52.47 166.20,50.40 171.35,48.44 176.58,46.59 181.89,44.85 187.28,43.23 192.73,41.73 198.25,40.37 203.83,39.13 209.47,38.02 215.15,37.05 220.88,36.22 226.64,35.52 232.43,34.97 238.25,34.57 244.08,34.31 249.93,34.19 255.77,34.22 261.61,34.40 267.43,34.72 273.24,35.19 279.02,35.80 284.77,36.55 290.47,37.44 296.13,38.46 301.74,39.62 307.29,40.92 312.78,42.34 318.20,43.88 323.54,45.55 328.81,47.33 334.01,49.23 339.11,51.23 344.14,53.34 349.07,55.55 353.91,57.85 358.67,60.25 363.33,62.73 367.90,65.29 372.37,67.93 376.75,70.64 381.03,73.42 385.22,76.27 389.32,79.17 393.32,82.13 397.23,85.14 401.05,88.20 404.79,91.30 408.43,94.44 411.98,97.61 415.45,100.82 418.84,104.06 422.15,107.32 425.37,110.60 428.52,113.91 431.58,117.23 434.58,120.57 437.50,123.91 440.35,127.27 443.13,130.63 445.84,134.00 448.48,137.37 451.06,140.74 453.58,144.11 456.04,147.47"/>
+<circle cx="48.52" cy="141.83" r="3.1"/>
+<circle cx="51.22" cy="141.83" r="3.1"/>
+<circle cx="53.59" cy="138.95" r="3.1"/>
+<circle cx="61.47" cy="129.80" r="3.1"/>
+<circle cx="82.54" cy="111.23" r="3.1"/>
+<circle cx="121.83" cy="83.12" r="3.1"/>
+<circle cx="180.57" cy="51.57" r="3.1"/>
+<circle cx="255.96" cy="31.05" r="3.1"/>
+<circle cx="336.26" cy="39.43" r="3.1"/>
+<circle cx="404.57" cy="82.59" r="3.1"/>
+<circle cx="456.42" cy="149.18" r="3.1"/>
+</svg>
+<div class="plot-key"><span>11 точек линии</span><span>Лучшая траектория</span></div>
+</div>
+<div class="outcome" aria-live="polite" aria-atomic="true">
+<div class="present"><strong>Два возможных ответа</strong><p>TanDEM-X <b>0,530°</b> · TerraSAR-X <b>0,531°</b></p></div>
+<div class="missing"><strong>Уверенная ошибка</strong><p>TerraSAR-X <b>0,531°</b> · TanDEM-X отсутствует</p></div>
+</div>
+<div class="plot-note">Запись теста · Ошибка RMS · Азимут × высота</div>
+</fieldset>
+<div class="findings">
+<div class="proof">
+<div><strong>1 267 / 1 295</strong><span>верных первых ответов с оценкой длительности</span></div>
+<div><strong>599 / 599</strong><span>уверенных ответов верны при наличии цели</span></div>
+<div><strong>12</strong><span>уверенных ошибок после удаления цели</span></div>
+<div><strong>8 / 8</strong><a href="https://github.com/artemoffM8/OrbitTrace#independent-geometry-check">тестов пакета пройдено ↗</a></div>
+</div>
+<p class="boundary">Линии созданы и проверены одной орбитальной моделью. Точность на реальных наблюдениях пока не измерена.</p>
+<details class="details"><summary>Как я проверял поиск</summary>
+<p>Для каждого пролёта я взял 11 точек за 100 секунд и добавил погрешности. Без оценки длительности правильный спутник оказался первым в 1 264 случаях, с оценкой в 90 секунд — в 1 267. Во втором режиме алгоритм отметил 294 неоднозначных случая. Затем я убрал из каждой выборки искомый спутник и повторил поиск с длительностью. В 12 случаях алгоритм уверенно ошибся. Прошли все 8 тестов пакета, включая сверку со Skyfield для шести точек наблюдения. В опубликованном замере на Mac с arm64 95% запросов заняли до 0,503 мс. Пролёты рассчитаны заранее. <a href="https://github.com/artemoffM8/OrbitTrace/blob/main/Sources/TraceBench/FirstLightBench.swift">Код проверки</a></p></details>
+</div>
+</section>
+<section class="lead" id="avenue">
+<div class="intro">
+<div class="leadtext">
+<div class="kicker">macOS &nbsp; / &nbsp; Metal · AVFoundation</div>
+<h2>Avenue <span>Cinematic Studio</span></h2>
 <p>В своём форке <a href="https://github.com/vincentneo/Avenue-GPX-Viewer">GPX-просмотрщика Винсента Нео</a> я сделал видеоредактор для Mac. Реализовал рендеринг рельефа на Metal, настройку камеры по ключевым кадрам и экспорт в 4K с синхронизацией под музыку через AVFoundation.</p>
 <div class="links"><a class="button" href="https://github.com/artemoffM8/Avenue-Cinematic-Studio">Код на GitHub ↗</a><a href="https://github.com/artemoffM8/Avenue-Cinematic-Studio/releases/download/studio-preview-1/Alpenglow-Sound-4K.mp4">Скачать 4K ↓</a><a href="https://github.com/artemoffM8/Avenue-Cinematic-Studio/releases/tag/studio-preview-1">Все три ролика</a></div>
 </div>
@@ -100,7 +189,7 @@
 <article><div class="tag">Оценка агентов</div><h3>Agent Reliability Lab</h3><p>Сравни двух вымышленных агентов по всем задачам, затем оставь только общие. Лидер поменяется, хотя результаты отдельных прогонов останутся прежними.</p><div class="links"><a href="../showcase/agent-lab/?lang=ru">Открыть пример →</a><a href="https://github.com/artemoffM8/automation-portfolio/blob/main/showcase/agent-lab/README.ru.md">Разбор на GitHub</a></div></article>
 <article><div class="tag">Проверка данных</div><h3>JARVIS</h3><p>Типографии нужно посчитать открытки. Выбери, какие заказы учитывать, и посмотри, почему при повторе номера заказа нужно остановить подготовку черновика.</p><div class="links"><a href="../showcase/jarvis/?lang=ru&amp;case=ambiguous">Открыть пример →</a><a href="https://github.com/artemoffM8/automation-portfolio/blob/main/showcase/jarvis/README.ru.md">Разбор на GitHub</a></div></article>
 </div></section>
-<aside class="links more"><a href="artemoffM8-Resume.pdf">Резюме · PDF на английском ↓</a><a href="https://github.com/artemoffM8">GitHub ↗</a><a href="../?lang=ru">Шесть демо автоматизации →</a></aside>
+<aside class="links more"><a href="artemoffM8-Resume.pdf?v=orbit1">Резюме · PDF на английском ↓</a><a href="https://github.com/artemoffM8">GitHub ↗</a><a href="../?lang=ru">Шесть демо автоматизации →</a></aside>
 </main>
 <footer id="contact"><div><h3>Связь по проектам</h3>
 <p>Для личного сообщения используй площадку, где мы познакомились. Вопросы на GitHub видны всем. Не прикладывай личные данные, пароли и файлы заказчиков.</p></div>
