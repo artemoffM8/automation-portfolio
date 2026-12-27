@@ -4,28 +4,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="Посмотрите пролёт спутника по диску Луны в ORBIT Observatory. Попробуйте поиск по траектории в OrbitTrace. Другие проекты — приложения для Mac и iPhone, эксперименты на Python.">
+<meta name="description" content="ORBIT Observatory 1.3.0 для Mac. Посмотрите симуляцию пролёта по диску Солнца, поднимитесь на орбиту к МКС и проверьте, как работает поиск по рисунку в Rewind.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://raw.githubusercontent.com; media-src 'self'; style-src 'self'; font-src 'self'; form-action 'none'; base-uri 'none'">
 <title>artemoffM8 · Разработчик · Swift и Python</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="artemoffM8">
-<meta property="og:title" content="ORBIT Observatory и OrbitTrace · artemoffM8">
-<meta property="og:description" content="Посмотрите пролёт спутника по диску Луны в ORBIT Observatory. Попробуйте поиск по траектории в OrbitTrace. Другие проекты — приложения для Mac и iPhone, эксперименты на Python.">
+<meta property="og:title" content="ORBIT Observatory 1.3.0 и OrbitTrace · artemoffM8">
+<meta property="og:description" content="ORBIT Observatory 1.3.0 для Mac. Посмотрите симуляцию пролёта по диску Солнца, поднимитесь на орбиту к МКС и проверьте, как работает поиск по рисунку в Rewind.">
 <meta property="og:url" content="https://artemoffm8.github.io/automation-portfolio/engineering/ru.html">
-<meta property="og:image" content="https://artemoffm8.github.io/automation-portfolio/engineering/orbit-share.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Смоделированный пролёт спутника по диску Луны над Шамони в ORBIT Observatory">
+<meta property="og:image" content="https://artemoffm8.github.io/automation-portfolio/engineering/orbit13-solar-transit.jpg">
+<meta property="og:image:width" content="2040">
+<meta property="og:image:height" content="1275">
+<meta property="og:image:alt" content="Симуляция пролёта SENTINEL-3A по диску Солнца за 3,54 секунды. Силуэт увеличен.">
 <meta property="og:locale" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="index.html">
 <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="work.css?v=orbit1">
+<link rel="stylesheet" href="work.css?v=orbit130">
 </head>
 <body>
 <header>
 <a class="brand" href="https://github.com/artemoffM8"><img width="33" height="28" alt="" src="../assets/mark.svg">artemoffM8</a>
-<nav aria-label="Навигация"><a href="#orbit" class="optional">ORBIT</a><a href="#orbittrace" class="optional">OrbitTrace</a><a href="#avenue" class="optional">Avenue</a><a href="#nami" class="optional">NAMI</a><a href="#replay" class="optional">Replay Lab</a><a href="#radar" class="optional">AI Radar</a><a href="#contact">Связь</a><a lang="en" hreflang="en" href="index.html">English</a><a class="cv" href="artemoffM8-Resume.pdf?v=orbit1">Резюме <span>EN</span> ↓</a></nav>
+<nav aria-label="Навигация"><a href="#orbit" class="optional">ORBIT</a><a href="#orbittrace" class="optional">OrbitTrace</a><a href="#avenue" class="optional">Avenue</a><a href="#nami" class="optional">NAMI</a><a href="#replay" class="optional">Replay Lab</a><a href="#radar" class="optional">AI Radar</a><a href="#contact">Связь</a><a lang="en" hreflang="en" href="index.html">English</a><a class="cv" href="artemoffM8-Resume.pdf?v=orbit130">Резюме <span>EN</span> ↓</a></nav>
 </header>
 <main>
 <section class="lead" id="orbit" aria-labelledby="orbit-heading">
@@ -33,26 +33,52 @@
 <div class="leadtext">
 <div class="kicker">Разработчик ПО &nbsp; / &nbsp; Swift + Python</div>
 <h1 id="orbit-heading">ORBIT <span>Observatory</span></h1>
-<p>Что за огонёк пролетел над горами? Нарисуйте его путь, и ORBIT подберёт спутники. В моём приложении для Mac можно повторить пролёт, подняться на орбиту и спланировать наблюдения без интернета.</p>
-<div class="links"><a class="button" href="#orbittrace">Демо поиска ↓</a><a href="https://github.com/artemoffM8/ORBIT-Observatory">GitHub ↗</a><a href="https://github.com/artemoffM8/ORBIT-Observatory/releases/tag/v1.0.0">Для Mac ↗</a></div>
+<p><strong>Что пролетело в небе?</strong> Нарисуйте путь огонька. Rewind найдёт похожие пролёты и сохранит рисунок, пока вы летите к спутнику. В версии 1.3 появились пролёты на фоне Солнца и русский интерфейс.</p>
+<div class="links"><a class="button" href="https://github.com/artemoffM8/ORBIT-Observatory/releases/tag/v1.3.0">Для Mac · 1.3.0 ↗</a><a href="#orbittrace">Демо поиска ↓</a><a href="https://github.com/artemoffM8/ORBIT-Observatory">GitHub ↗</a></div>
 <p class="platform">SwiftUI · Metal · macOS 14+ · Apple silicon</p>
 </div>
-<figure class="film orbit-film">
-<video controls playsinline preload="none" width="1280" height="720" poster="orbit.webp" aria-label="Четыре события в симуляции неба над Шамони, от сближения спутников до восхода Луны. Видео без звука." aria-describedby="orbit-note">
+<fieldset id="orbit-gallery" class="film orbit-film">
+<legend class="sr">Скриншоты ORBIT Observatory 1.3.0 и ролик первой версии</legend>
+<input type="radio" class="sr" name="scene" id="view-sun" aria-controls="show-sun" checked><label for="view-sun">Солнце</label>
+<input type="radio" class="sr" name="scene" id="view-moon" aria-controls="show-moon"><label for="view-moon">Луна</label>
+<input type="radio" class="sr" name="scene" id="view-path" aria-controls="show-path"><label for="view-path">Rewind</label>
+<input type="radio" class="sr" name="scene" id="view-iss" aria-controls="show-iss"><label for="view-iss">Орбита</label>
+<input type="radio" class="sr" name="scene" id="view-movie" aria-controls="show-movie" aria-label="Открыть ролик из версии 1.0, 24 секунды"><label for="view-movie">▶ 0:24</label>
+<div class="scenes" aria-live="polite">
+<figure id="show-sun">
+<a href="orbit13-solar-transit.jpg" class="enlarge" aria-label="Увеличить · SENTINEL-3A на фоне Солнца"><img width="2040" height="1275" fetchpriority="high" src="orbit13-solar-transit.jpg" alt="Симуляция пролёта SENTINEL-3A по диску Солнца за 3,54 секунды. Силуэт увеличен."></a>
+<figcaption class="filmhead"><strong>SENTINEL-3A на фоне Солнца</strong><span>3,54 с · <a href="orbit13-solar-transit.jpg">Увеличить ↗</a></span></figcaption>
+</figure>
+<figure id="show-moon">
+<a href="orbit13-observatory.jpg" class="enlarge" aria-label="Увеличить · STARLINK-3270 на фоне Луны"><img width="2040" height="1275" loading="lazy" src="orbit13-observatory.jpg" alt="В плане наблюдений над Шамони показан прогноз пролёта STARLINK-3270 на фоне Луны."></a>
+<figcaption class="filmhead"><strong>STARLINK-3270 на фоне Луны</strong><span>1,61 с · <a href="orbit13-observatory.jpg">Увеличить ↗</a></span></figcaption>
+</figure>
+<figure id="show-path">
+<a href="orbit13-rewind.jpg" class="enlarge" aria-label="Увеличить · Одна линия для МКС и Crew Dragon 13"><img width="2040" height="1275" loading="lazy" src="orbit13-rewind.jpg" alt="Нарисованная линия совпала с траекторией МКС и пристыкованного корабля Crew Dragon 13."></a>
+<figcaption class="filmhead"><strong>Одна линия для МКС и Crew Dragon 13</strong><span><a href="orbit13-rewind.jpg">Увеличить ↗</a></span></figcaption>
+</figure>
+<figure id="show-iss">
+<a href="orbit13-in-orbit.jpg" class="enlarge" aria-label="Увеличить · Вслед за МКС над Землёй"><img width="2040" height="1275" loading="lazy" src="orbit13-in-orbit.jpg" alt="Трёхмерная модель МКС над освещённым краем Земли."></a>
+<figcaption class="filmhead"><strong>Вслед за МКС над Землёй</strong><span>419 км · <a href="orbit13-in-orbit.jpg">Увеличить ↗</a></span></figcaption>
+</figure>
+<figure id="show-movie"><video controls playsinline preload="none" width="1280" height="720" poster="orbit.webp" aria-label="Четыре события в симуляции неба над Шамони, от сближения спутников до восхода Луны. Видео без звука." aria-describedby="orbit-note">
 <source src="orbit.mp4" type="video/mp4">
 <track kind="captions" label="Русский" srclang="ru" src="orbit.ru.vtt">
 <a href="https://github.com/artemoffM8/ORBIT-Observatory/releases/download/v1.0.0/ORBIT-Observatory.mp4">Смотреть ролик</a></video>
-<figcaption id="orbit-note"><div class="filmhead"><strong>Ночь в Шамони</strong><span>00:24 · Без звука · <a href="https://github.com/artemoffM8/ORBIT-Observatory/releases/download/v1.0.0/ORBIT-Observatory.mp4">1080p ↓</a></span></div>
-<div class="credit">Симуляция · USSPACECOM / CelesTrak · NASA GSFC / ASU · <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/credits/Credits.txt">Источники</a></div></figcaption>
-</figure>
+<figcaption id="orbit-note"><div class="filmhead"><strong>Ночь в Шамони · v1.0</strong><span>00:24 · Без звука · <a href="https://github.com/artemoffM8/ORBIT-Observatory/releases/download/v1.0.0/ORBIT-Observatory.mp4">1080p ↓</a></span></div></figcaption></figure>
+</div>
+<div class="credit">Симуляция · CelesTrak · NASA GSFC / ASU · <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/credits/Credits.txt">Источники</a></div>
+<div class="sun-note">Никогда не смотрите на Солнце без защиты.</div>
+</fieldset>
 </div>
 <div class="proof">
-<div><strong>1 536</strong><span>спутников в суточной симуляции</span></div>
-<div><strong>37</strong><a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md#other-checks">тестов XCTest пройдено ↗</a></div>
-<div><strong>630</strong><span>переходов между сценами проверено</span></div>
-<details><summary>О версии 1.0.0</summary>
-<p>Проверил 273 окна наблюдений в 13 точках. Исходники приложения закрыты. У сборки подпись ad hoc. Нотаризации Apple нет. macOS может заблокировать запуск. <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md">Отчёт о проверке</a></p></details>
+<div><strong>1 665</strong><span>объектов в суточной симуляции</span></div>
+<div><strong>119</strong><a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md#other-checks">тестов XCTest пройдено ↗</a></div>
+<div><strong>12 / 12</strong><a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md#transits-and-eclipses">совпадений с расчётом Skyfield¹ ↗</a></div>
+<details><summary>О сборке 1.3.0</summary>
+<p>Проверил 630 переходов между сценами и 273 окна наблюдений в 13 местах. ORBIT сохраняет место наблюдения только с вашего согласия и только на этом Mac.</p><p>Исходники приложения закрыты. У сборки подпись ad hoc, без нотаризации Apple. macOS может заблокировать запуск. Оставьте защиту системы включённой. <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md">Отчёт о проверке</a></p></details>
 </div>
+<p class="method">¹ Для Шамони я повторил расчёт в Skyfield с эфемеридами JPL DE421 на выборке CelesTrak Active. По всем 12 пролётам расхождение во времени середины составило не более 0,1 секунды. Это сравнение двух моделей.</p>
 </section>
 <section id="orbittrace" class="feature trace" aria-labelledby="trace-heading">
 <div class="trace-info">
@@ -110,11 +136,12 @@
 <div><strong>1 267 / 1 295</strong><span>верных первых ответов с оценкой длительности</span></div>
 <div><strong>599 / 599</strong><span>уверенных ответов верны при наличии цели</span></div>
 <div><strong>12</strong><span>уверенных ошибок после удаления цели</span></div>
-<div><strong>8 / 8</strong><a href="https://github.com/artemoffM8/OrbitTrace#independent-geometry-check">тестов пакета пройдено ↗</a></div>
+<div><strong>14 / 14</strong><a href="https://github.com/artemoffM8/OrbitTrace#try-it">тестов пакета пройдено ↗</a></div>
 </div>
 <p class="boundary">Линии созданы и проверены одной орбитальной моделью. Точность на реальных наблюдениях пока не измерена.</p>
 <details class="details"><summary>Как я проверял поиск</summary>
-<p>Для каждого пролёта я взял 11 точек за 100 секунд и добавил погрешности. Без оценки длительности правильный спутник оказался первым в 1 264 случаях, с оценкой в 90 секунд — в 1 267. Во втором режиме алгоритм отметил 294 неоднозначных случая. Затем я убрал из каждой выборки искомый спутник и повторил поиск с длительностью. В 12 случаях алгоритм уверенно ошибся. Прошли все 8 тестов пакета, включая сверку со Skyfield для шести точек наблюдения. В опубликованном замере на Mac с arm64 95% запросов заняли до 0,503 мс. Пролёты рассчитаны заранее. <a href="https://github.com/artemoffM8/OrbitTrace/blob/main/Sources/TraceBench/FirstLightBench.swift">Код проверки</a></p></details>
+<p>Для каждого пролёта я взял 11 точек за 100 секунд и добавил погрешности. С оценкой длительности в 90 секунд число верных первых ответов выросло с 1 264 до 1 267. В 294 случаях алгоритм отметил неоднозначность. На Mac с Apple silicon при заранее рассчитанных пролётах 95% запросов заняли до 0,559 мс. <a href="https://github.com/artemoffM8/OrbitTrace/blob/main/Sources/TraceBench/FirstLightBench.swift">Код проверки</a></p>
+<p>В отдельной симуляции для Веллингтона и Берлина я взял траектории из Skyfield. Правильный спутник оказался первым в 815 из 822 случаев. Когда цели в каталоге не было, независимая отметка начала с точностью ±2 секунды снизила число уверенных ошибок с 12 до 8 на первой выборке и с 5 до 1 на второй. <a href="https://github.com/artemoffM8/OrbitTrace#independent-sample-and-timing-evidence">Вторая выборка</a></p></details>
 </div>
 </section>
 <section class="lead" id="avenue">
@@ -189,7 +216,7 @@
 <article><div class="tag">Оценка агентов</div><h3>Agent Reliability Lab</h3><p>Сравни двух вымышленных агентов по всем задачам, затем оставь только общие. Лидер поменяется, хотя результаты отдельных прогонов останутся прежними.</p><div class="links"><a href="../showcase/agent-lab/?lang=ru">Открыть пример →</a><a href="https://github.com/artemoffM8/automation-portfolio/blob/main/showcase/agent-lab/README.ru.md">Разбор на GitHub</a></div></article>
 <article><div class="tag">Проверка данных</div><h3>JARVIS</h3><p>Типографии нужно посчитать открытки. Выбери, какие заказы учитывать, и посмотри, почему при повторе номера заказа нужно остановить подготовку черновика.</p><div class="links"><a href="../showcase/jarvis/?lang=ru&amp;case=ambiguous">Открыть пример →</a><a href="https://github.com/artemoffM8/automation-portfolio/blob/main/showcase/jarvis/README.ru.md">Разбор на GitHub</a></div></article>
 </div></section>
-<aside class="links more"><a href="artemoffM8-Resume.pdf?v=orbit1">Резюме · PDF на английском ↓</a><a href="https://github.com/artemoffM8">GitHub ↗</a><a href="../?lang=ru">Шесть демо автоматизации →</a></aside>
+<aside class="links more"><a href="artemoffM8-Resume.pdf?v=orbit130">Резюме · PDF на английском ↓</a><a href="https://github.com/artemoffM8">GitHub ↗</a><a href="../?lang=ru">Шесть демо автоматизации →</a></aside>
 </main>
 <footer id="contact"><div><h3>Связь по проектам</h3>
 <p>Для личного сообщения используй площадку, где мы познакомились. Вопросы на GitHub видны всем. Не прикладывай личные данные, пароли и файлы заказчиков.</p></div>

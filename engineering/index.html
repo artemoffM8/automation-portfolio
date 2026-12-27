@@ -4,28 +4,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="Watch a satellite cross the Moon in ORBIT Observatory. Try a simulated match in OrbitTrace, my open-source Swift package. Explore my Mac, iPhone and Python projects.">
+<meta name="description" content="Explore ORBIT Observatory 1.3.0 for Mac. Replay a solar transit, follow the ISS into orbit and test the open-source Swift matcher behind Rewind.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://raw.githubusercontent.com; media-src 'self'; style-src 'self'; font-src 'self'; form-action 'none'; base-uri 'none'">
 <title>artemoffM8 · Software Engineer · Swift &amp; Python</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="artemoffM8">
-<meta property="og:title" content="ORBIT Observatory &amp; OrbitTrace · artemoffM8">
-<meta property="og:description" content="Watch a satellite cross the Moon in ORBIT Observatory. Try a simulated match in OrbitTrace, my open-source Swift package. Explore my Mac, iPhone and Python projects.">
+<meta property="og:title" content="ORBIT Observatory 1.3.0 &amp; OrbitTrace · artemoffM8">
+<meta property="og:description" content="Explore ORBIT Observatory 1.3.0 for Mac. Replay a solar transit, follow the ISS into orbit and test the open-source Swift matcher behind Rewind.">
 <meta property="og:url" content="https://artemoffm8.github.io/automation-portfolio/engineering/">
-<meta property="og:image" content="https://artemoffm8.github.io/automation-portfolio/engineering/orbit-share.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A simulated satellite transit across the Moon above Chamonix in ORBIT Observatory">
+<meta property="og:image" content="https://artemoffm8.github.io/automation-portfolio/engineering/orbit13-solar-transit.jpg">
+<meta property="og:image:width" content="2040">
+<meta property="og:image:height" content="1275">
+<meta property="og:image:alt" content="SENTINEL-3A crosses the Sun in a simulated 3.54-second transit. The silhouette is enlarged.">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="ru" href="ru.html">
 <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="work.css?v=orbit1">
+<link rel="stylesheet" href="work.css?v=orbit130">
 </head>
 <body>
 <header>
 <a class="brand" href="https://github.com/artemoffM8"><img width="33" height="28" alt="" src="../assets/mark.svg">artemoffM8</a>
-<nav aria-label="Navigation"><a href="#orbit" class="optional">ORBIT</a><a href="#orbittrace" class="optional">OrbitTrace</a><a href="#avenue" class="optional">Avenue</a><a href="#nami" class="optional">NAMI</a><a href="#replay" class="optional">Replay Lab</a><a href="#radar" class="optional">AI Radar</a><a href="#contact">Contact</a><a lang="ru" hreflang="ru" href="ru.html">Русский</a><a class="cv" href="artemoffM8-Resume.pdf?v=orbit1">Résumé <span>PDF</span> ↓</a></nav>
+<nav aria-label="Navigation"><a href="#orbit" class="optional">ORBIT</a><a href="#orbittrace" class="optional">OrbitTrace</a><a href="#avenue" class="optional">Avenue</a><a href="#nami" class="optional">NAMI</a><a href="#replay" class="optional">Replay Lab</a><a href="#radar" class="optional">AI Radar</a><a href="#contact">Contact</a><a lang="ru" hreflang="ru" href="ru.html">Русский</a><a class="cv" href="artemoffM8-Resume.pdf?v=orbit130">Résumé <span>PDF</span> ↓</a></nav>
 </header>
 <main>
 <section class="lead" id="orbit" aria-labelledby="orbit-heading">
@@ -33,26 +33,52 @@
 <div class="leadtext">
 <div class="kicker">Software engineer &nbsp; / &nbsp; Swift + Python</div>
 <h1 id="orbit-heading">ORBIT <span>Observatory</span></h1>
-<p>What was that light over the mountains? Draw its path and ORBIT finds satellites that fit. I built the Mac app to replay a pass from the ground, follow it into orbit and plan the next night offline.</p>
-<div class="links"><a class="button" href="#orbittrace">Try OrbitTrace ↓</a><a href="https://github.com/artemoffM8/ORBIT-Observatory">GitHub ↗</a><a href="https://github.com/artemoffM8/ORBIT-Observatory/releases/tag/v1.0.0">Mac preview ↗</a></div>
+<p><strong>What just flew by?</strong> Sketch the path of a light. Rewind finds likely satellites and lets you follow one into orbit without losing your line. Version 1.3 adds solar transit replays and a Russian interface.</p>
+<div class="links"><a class="button" href="https://github.com/artemoffM8/ORBIT-Observatory/releases/tag/v1.3.0">Mac preview<span class="version-dot"> ·</span> 1.3.0 ↗</a><a href="#orbittrace">Try demo ↓</a><a href="https://github.com/artemoffM8/ORBIT-Observatory">GitHub ↗</a></div>
 <p class="platform">SwiftUI · Metal · macOS 14+ · Apple silicon</p>
 </div>
-<figure class="film orbit-film">
-<video controls playsinline preload="none" width="1280" height="720" poster="orbit.webp" aria-label="Four simulated events over Chamonix, from a close pass to moonrise. Silent film." aria-describedby="orbit-note">
+<fieldset id="orbit-gallery" class="film orbit-film">
+<legend class="sr">ORBIT Observatory 1.3.0 screenshots and original film</legend>
+<input type="radio" class="sr" name="scene" id="view-sun" aria-controls="show-sun" checked><label for="view-sun">Sun</label>
+<input type="radio" class="sr" name="scene" id="view-moon" aria-controls="show-moon"><label for="view-moon">Moon</label>
+<input type="radio" class="sr" name="scene" id="view-path" aria-controls="show-path"><label for="view-path">Rewind</label>
+<input type="radio" class="sr" name="scene" id="view-iss" aria-controls="show-iss"><label for="view-iss">Orbit</label>
+<input type="radio" class="sr" name="scene" id="view-movie" aria-controls="show-movie" aria-label="Show the 24-second film from version 1.0"><label for="view-movie">▶ 0:24</label>
+<div class="scenes" aria-live="polite">
+<figure id="show-sun">
+<a href="orbit13-solar-transit.jpg" class="enlarge" aria-label="Full size · SENTINEL-3A across the Sun"><img width="2040" height="1275" fetchpriority="high" src="orbit13-solar-transit.jpg" alt="SENTINEL-3A crosses the Sun in a simulated 3.54-second transit. The silhouette is enlarged."></a>
+<figcaption class="filmhead"><strong>SENTINEL-3A across the Sun</strong><span>3.54 s · <a href="orbit13-solar-transit.jpg">Full size ↗</a></span></figcaption>
+</figure>
+<figure id="show-moon">
+<a href="orbit13-observatory.jpg" class="enlarge" aria-label="Full size · STARLINK-3270 across the Moon"><img width="2040" height="1275" loading="lazy" src="orbit13-observatory.jpg" alt="The night planner shows a predicted lunar transit of STARLINK-3270 over Chamonix."></a>
+<figcaption class="filmhead"><strong>STARLINK-3270 across the Moon</strong><span>1.61 s · <a href="orbit13-observatory.jpg">Full size ↗</a></span></figcaption>
+</figure>
+<figure id="show-path">
+<a href="orbit13-rewind.jpg" class="enlarge" aria-label="Full size · One trace for the ISS and Crew Dragon 13"><img width="2040" height="1275" loading="lazy" src="orbit13-rewind.jpg" alt="Rewind matches one arc drawn in the sky to the ISS with Crew Dragon 13 docked."></a>
+<figcaption class="filmhead"><strong>One trace for the ISS and Crew Dragon 13</strong><span><a href="orbit13-rewind.jpg">Full size ↗</a></span></figcaption>
+</figure>
+<figure id="show-iss">
+<a href="orbit13-in-orbit.jpg" class="enlarge" aria-label="Full size · Following the ISS above Earth"><img width="2040" height="1275" loading="lazy" src="orbit13-in-orbit.jpg" alt="A 3D model of the ISS above the sunlit edge of Earth."></a>
+<figcaption class="filmhead"><strong>Following the ISS above Earth</strong><span>419 km · <a href="orbit13-in-orbit.jpg">Full size ↗</a></span></figcaption>
+</figure>
+<figure id="show-movie"><video controls playsinline preload="none" width="1280" height="720" poster="orbit.webp" aria-label="Four simulated events over Chamonix, from a close pass to moonrise. Silent film." aria-describedby="orbit-note">
 <source src="orbit.mp4" type="video/mp4">
 <track kind="captions" label="English" srclang="en" src="orbit.en.vtt">
 <a href="https://github.com/artemoffM8/ORBIT-Observatory/releases/download/v1.0.0/ORBIT-Observatory.mp4">Watch the film</a></video>
-<figcaption id="orbit-note"><div class="filmhead"><strong>A night in Chamonix</strong><span>00:24 · Silent · <a href="https://github.com/artemoffM8/ORBIT-Observatory/releases/download/v1.0.0/ORBIT-Observatory.mp4">1080p ↓</a></span></div>
-<div class="credit">Simulation · USSPACECOM / CelesTrak · NASA GSFC / ASU · <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/credits/Credits.txt">Credits</a></div></figcaption>
-</figure>
+<figcaption id="orbit-note"><div class="filmhead"><strong>A night in Chamonix · v1.0</strong><span>00:24 · Silent · <a href="https://github.com/artemoffM8/ORBIT-Observatory/releases/download/v1.0.0/ORBIT-Observatory.mp4">1080p ↓</a></span></div></figcaption></figure>
+</div>
+<div class="credit">Simulation · CelesTrak · NASA GSFC / ASU · <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/credits/Credits.txt">Credits</a></div>
+<div class="sun-note">Never look at the Sun without protection.</div>
+</fieldset>
 </div>
 <div class="proof">
-<div><strong>1,536</strong><span>satellites in a 24-hour replay</span></div>
-<div><strong>37</strong><a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md#other-checks">XCTest cases passed ↗</a></div>
-<div><strong>630</strong><span>scene transitions checked</span></div>
-<details><summary>About preview 1.0.0</summary>
-<p>I checked 273 viewing windows at 13 sites. The app source is private. The preview has an ad hoc signature and lacks Apple notarization. macOS may block it. <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md">Build notes</a></p></details>
+<div><strong>1,665</strong><span>objects in a 24-hour replay</span></div>
+<div><strong>119</strong><a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md#other-checks">XCTest cases passed ↗</a></div>
+<div><strong>12 / 12</strong><a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md#transits-and-eclipses">solar transits matched Skyfield¹ ↗</a></div>
+<details><summary>About preview 1.3.0</summary>
+<p>I tested 630 scene transitions and 273 viewing windows at 13 sites. ORBIT only saves a place on this Mac if you opt in.</p><p>The app source is private. This ad hoc signed build lacks Apple notarization. macOS may block it. Keep system protections enabled. <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md">Verification report</a></p></details>
 </div>
+<p class="method">¹ I checked the CelesTrak Active subset over Chamonix against Skyfield and JPL DE421. The two models agreed on all 12 solar transit midpoints to within 0.1 seconds. Both are simulations.</p>
 </section>
 <section id="orbittrace" class="feature trace" aria-labelledby="trace-heading">
 <div class="trace-info">
@@ -110,11 +136,12 @@
 <div><strong>1,267 / 1,295</strong><span>correct first choices with estimated duration</span></div>
 <div><strong>599 / 599</strong><span>strong matches were correct with the target present</span></div>
 <div><strong>12</strong><span>strong false positives with the target missing</span></div>
-<div><strong>8 / 8</strong><a href="https://github.com/artemoffM8/OrbitTrace#independent-geometry-check">package tests passed ↗</a></div>
+<div><strong>14 / 14</strong><a href="https://github.com/artemoffM8/OrbitTrace#try-it">package tests passed ↗</a></div>
 </div>
 <p class="boundary">The same orbital model generated and matched these lines. Accuracy on real sightings remains unmeasured.</p>
 <details class="details"><summary>How I tested the matcher</summary>
-<p>For each simulated pass, I generated 11 unevenly spaced points over 100 seconds and added angular noise. I ran the search with and without a 90-second duration estimate. The estimate improved the number of correct first choices from 1,264 to 1,267. The matcher flagged 294 cases as ambiguous. When I removed each true target and repeated the timed search, 12 answers were strong and wrong. All 8 package tests passed, including a comparison with Skyfield at six sites. The published p95 was 0.503 ms per search on an arm64 Mac with passes precomputed. <a href="https://github.com/artemoffM8/OrbitTrace/blob/main/Sources/TraceBench/FirstLightBench.swift">Benchmark code</a></p></details>
+<p>For each simulated pass I sampled 11 points over 100 seconds and added angular noise. A 90-second duration estimate improved the number of correct first choices from 1,264 to 1,267. The matcher flagged 294 cases as ambiguous. With passes precomputed on an Apple silicon Mac, the 95th percentile search time was 0.559 ms. <a href="https://github.com/artemoffM8/OrbitTrace/blob/main/Sources/TraceBench/FirstLightBench.swift">Benchmark code</a></p>
+<p>On a separate set of simulated paths from Wellington and Berlin generated with Skyfield, the correct satellite ranked first 815 times in 822 trials. With the target missing, a separate start time accurate to ±2 seconds reduced strong false matches from 12 to 8 in the original sample and from 5 to 1 in the second. <a href="https://github.com/artemoffM8/OrbitTrace#independent-sample-and-timing-evidence">Independent sample</a></p></details>
 </div>
 </section>
 <section class="lead" id="avenue">
@@ -189,7 +216,7 @@
 <article><div class="tag">Evaluation</div><h3>Agent Reliability Lab</h3><p>Compare two fictional agents on all tasks, then switch to the tasks both attempted. The leader changes even though every individual result stays the same.</p><div class="links"><a href="../showcase/agent-lab/?lang=en">Try the example →</a><a href="https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/agent-lab">Read on GitHub</a></div></article>
 <article><div class="tag">Data validation</div><h3>JARVIS</h3><p>A print shop needs a card count. Choose which orders to include, then see why a repeated order ID can put the draft on hold.</p><div class="links"><a href="../showcase/jarvis/?lang=en&amp;case=ambiguous">Try the example →</a><a href="https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/jarvis">Read on GitHub</a></div></article>
 </div></section>
-<aside class="links more"><a href="artemoffM8-Resume.pdf?v=orbit1">Résumé · PDF ↓</a><a href="https://github.com/artemoffM8">GitHub ↗</a><a href="../?lang=en">Six automation demos →</a></aside>
+<aside class="links more"><a href="artemoffM8-Resume.pdf?v=orbit130">Résumé · PDF ↓</a><a href="https://github.com/artemoffM8">GitHub ↗</a><a href="../?lang=en">Six automation demos →</a></aside>
 </main>
 <footer id="contact"><div><h3>Project inquiries</h3>
 <p>For private inquiries, use the platform where we met. GitHub issues are public. Please leave out personal details, credentials and client files.</p></div>

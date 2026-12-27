@@ -178,3 +178,58 @@ footer{gap:15px}.more{margin:0}
   .experiment input:checked+label{outline:2px solid Highlight;outline-offset:-4px}
   .skyplot polyline,.skyplot circle{stroke:CanvasText}.skyplot text{fill:CanvasText}
 }
+
+/* ORBIT gallery */
+#orbit-gallery{
+  display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-content:start;
+  min-inline-size:0;border:0;margin:0;padding:0;scroll-margin-top:16px;position:relative;
+  --sun:#ffd19b;--active:var(--mint)
+}
+#orbit-gallery:has(#view-sun:checked){--active:var(--sun)}
+#orbit-gallery label{
+  cursor:pointer;display:grid;place-items:center;
+  min-height:44px;font-size:14px;font-weight:720;line-height:1.2;
+  color:var(--dim);border-bottom:2px solid var(--line);transition:color .14s
+}
+#orbit-gallery label:hover{color:var(--fg);background:#14232c}
+#orbit-gallery input:checked+label{color:var(--active);border-color:var(--active)}
+#orbit-gallery input:focus-visible+label{outline:2px solid var(--fg);outline-offset:-3px}
+#orbit-gallery>div{grid-column:1/-1}
+.scenes{margin-top:14px}
+.scenes figure,.sun-note{display:none}
+#view-sun:checked~.scenes #show-sun,#view-sun:checked~.sun-note,
+#view-moon:checked~.scenes #show-moon,#view-path:checked~.scenes #show-path,
+#view-iss:checked~.scenes #show-iss,#view-movie:checked~.scenes #show-movie{display:block}
+.enlarge,.enlarge img,.orbit-film video{display:block;width:100%;height:auto;border-radius:12px}
+.enlarge{cursor:zoom-in}
+.enlarge img,.orbit-film video{aspect-ratio:8/5;object-fit:contain;outline:1px solid var(--line);background:#04080e}
+#orbit-gallery .filmhead span{color:var(--active)}
+#orbit-gallery .filmhead{line-height:1.4;margin-top:12px}
+.sun-note{color:var(--sun);font-size:12px;font-weight:650;margin-top:4px}
+#orbit .proof{padding-bottom:18px}
+.method{font-size:13px;line-height:1.6;max-width:94ch;margin:0 0 32px}
+@media(min-width:801px){
+  #orbit .intro{padding-top:32px}
+  #orbit-gallery{min-height:calc(min(49.9vw,620px)*.625 + 160px)}
+}
+@media(max-width:1000px){#orbit-gallery label{font-size:13px}}
+@media(max-width:800px){
+  #orbit .intro{gap:15px}
+  #orbit-gallery{width:100%}
+}
+@media(max-width:480px){
+  #orbit-gallery label{font-size:12px}
+  .scenes{margin-top:10px}
+  .method,.sun-note{font-size:12px}
+}
+@media(max-width:350px){#orbit-gallery label{font-size:11px}}
+@media(forced-colors:active){
+  #orbit-gallery input:checked+label{outline:2px solid Highlight;outline-offset:-4px}
+}
+@media(max-width:480px){
+  #orbit-gallery .filmhead{align-items:flex-start;flex-direction:column;gap:3px}
+}
+@media(max-width:350px){
+  #orbit .links .version-dot{display:none}
+  #orbit .links{gap:7px}
+}
