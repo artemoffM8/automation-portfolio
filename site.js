@@ -18,7 +18,7 @@
            'Попробуйте записаться в автосервис в тестовом чате. Подтвердите заявку и повторите событие, чтобы проверить число записей.']
     },
     {
-      id:'invoice', type:'data', title:['PDF invoice checker','Проверка счетов из PDF'],
+      id:'invoice', type:'data', title:['Invoice total checker','Сверка суммы счёта'],
       intro:['Find the $5 discrepancy between the printed total and the line items on invoice A-102.',
              'Найдите расхождение в 5 долларов между итогом счёта A-102 и суммой позиций.'],
       how:['The values have already been extracted from a sample PDF. Change the quantity, price or printed total to check the math.',

@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="ORBIT Observatory 1.3.0 для Mac. Посмотрите симуляцию пролёта по диску Солнца, поднимитесь на орбиту к МКС и проверьте, как работает поиск по рисунку в Rewind.">
+<meta name="description" content="ORBIT Observatory 1.4.0 для Mac. Выберите событие на панораме неба или проверьте, как Rewind сопоставляет рисунок с траекториями спутников.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://raw.githubusercontent.com; media-src 'self'; style-src 'self'; font-src 'self'; form-action 'none'; base-uri 'none'">
 <title>artemoffM8 · Разработчик · Swift и Python</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="artemoffM8">
-<meta property="og:title" content="ORBIT Observatory 1.3.0 и OrbitTrace · artemoffM8">
-<meta property="og:description" content="ORBIT Observatory 1.3.0 для Mac. Посмотрите симуляцию пролёта по диску Солнца, поднимитесь на орбиту к МКС и проверьте, как работает поиск по рисунку в Rewind.">
+<meta property="og:title" content="ORBIT Observatory 1.4.0 и OrbitTrace · artemoffM8">
+<meta property="og:description" content="ORBIT Observatory 1.4.0 для Mac. Выберите событие на панораме неба или проверьте, как Rewind сопоставляет рисунок с траекториями спутников.">
 <meta property="og:url" content="https://artemoffm8.github.io/automation-portfolio/engineering/ru.html">
 <meta property="og:image" content="https://artemoffm8.github.io/automation-portfolio/engineering/orbit13-solar-transit.jpg">
 <meta property="og:image:width" content="2040">
 <meta property="og:image:height" content="1275">
-<meta property="og:image:alt" content="Симуляция пролёта SENTINEL-3A по диску Солнца за 3,54 секунды. Силуэт увеличен.">
+<meta property="og:image:alt" content="ORBIT 1.3.0 · Симуляция пролёта SENTINEL-3A по диску Солнца за 3,54 секунды. Силуэт увеличен.">
 <meta property="og:locale" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="index.html">
@@ -25,7 +25,7 @@
 <body>
 <header>
 <a class="brand" href="https://github.com/artemoffM8"><img width="33" height="28" alt="" src="../assets/mark.svg">artemoffM8</a>
-<nav aria-label="Навигация"><a href="#orbit" class="optional">ORBIT</a><a href="#orbittrace" class="optional">OrbitTrace</a><a href="#avenue" class="optional">Avenue</a><a href="#nami" class="optional">NAMI</a><a href="#replay" class="optional">Replay Lab</a><a href="#radar" class="optional">AI Radar</a><a href="#contact">Связь</a><a lang="en" hreflang="en" href="index.html">English</a><a class="cv" href="artemoffM8-Resume.pdf?v=orbit130">Резюме <span>EN</span> ↓</a></nav>
+<nav aria-label="Навигация"><a href="#orbit" class="optional">ORBIT</a><a href="#orbittrace" class="optional">OrbitTrace</a><a href="#avenue" class="optional">Avenue</a><a href="#nami" class="optional">NAMI</a><a href="#replay" class="optional">Replay Lab</a><a href="#radar" class="optional">AI Radar</a><a href="#contact">Связь</a><a lang="en" hreflang="en" href="index.html">English</a><a class="cv" href="artemoffM8-Resume.pdf?v=orbit140-21">Резюме <span>EN</span> ↓</a></nav>
 </header>
 <main>
 <section class="lead" id="orbit" aria-labelledby="orbit-heading">
@@ -33,8 +33,8 @@
 <div class="leadtext">
 <div class="kicker">Разработчик ПО &nbsp; / &nbsp; Swift + Python</div>
 <h1 id="orbit-heading">ORBIT <span>Observatory</span></h1>
-<p><strong>Что пролетело в небе?</strong> Нарисуйте путь огонька. Rewind найдёт похожие пролёты и сохранит рисунок, пока вы летите к спутнику. В версии 1.3 появились пролёты на фоне Солнца и русский интерфейс.</p>
-<div class="links"><a class="button" href="https://github.com/artemoffM8/ORBIT-Observatory/releases/tag/v1.3.0">Для Mac · 1.3.0 ↗</a><a href="#orbittrace">Демо поиска ↓</a><a href="https://github.com/artemoffM8/ORBIT-Observatory">GitHub ↗</a></div>
+<p><strong>Что пролетело в небе?</strong> Нарисуйте путь огонька. Rewind найдёт похожие пролёты и сохранит рисунок, пока вы летите к спутнику. Выберите событие в режиме «Панорама», чтобы увидеть его путь по небу.</p>
+<div class="links"><a class="button" href="https://github.com/artemoffM8/ORBIT-Observatory/releases/tag/v1.4.0">Для Mac · 1.4.0 ↗</a><a href="#orbittrace">Демо поиска ↓</a><a href="https://github.com/artemoffM8/ORBIT-Observatory">GitHub ↗</a></div>
 <p class="platform">SwiftUI · Metal · macOS 14+ · Apple silicon</p>
 </div>
 <fieldset id="orbit-gallery" class="film orbit-film">
@@ -67,16 +67,16 @@
 <a href="https://github.com/artemoffM8/ORBIT-Observatory/releases/download/v1.0.0/ORBIT-Observatory.mp4">Смотреть ролик</a></video>
 <figcaption id="orbit-note"><div class="filmhead"><strong>Ночь в Шамони · v1.0</strong><span>00:24 · Без звука · <a href="https://github.com/artemoffM8/ORBIT-Observatory/releases/download/v1.0.0/ORBIT-Observatory.mp4">1080p ↓</a></span></div></figcaption></figure>
 </div>
-<div class="credit">Симуляция · CelesTrak · NASA GSFC / ASU · <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/credits/Credits.txt">Источники</a></div>
+<div class="credit">Кадры: v1.3.0 · Ролик: v1.0 · Симуляция · CelesTrak · NASA GSFC / ASU · <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/credits/Credits.txt">Источники</a></div>
 <div class="sun-note">Никогда не смотрите на Солнце без защиты.</div>
 </fieldset>
 </div>
 <div class="proof">
 <div><strong>1 665</strong><span>объектов в суточной симуляции</span></div>
-<div><strong>119</strong><a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md#other-checks">тестов XCTest пройдено ↗</a></div>
-<div><strong>12 / 12</strong><a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md#transits-and-eclipses">совпадений с расчётом Skyfield¹ ↗</a></div>
-<details><summary>О сборке 1.3.0</summary>
-<p>Проверил 630 переходов между сценами и 273 окна наблюдений в 13 местах. ORBIT сохраняет место наблюдения только с вашего согласия и только на этом Mac.</p><p>Исходники приложения закрыты. У сборки подпись ad hoc, без нотаризации Apple. macOS может заблокировать запуск. Оставьте защиту системы включённой. <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md">Отчёт о проверке</a></p></details>
+<div><strong>124</strong><a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/v1.4.0/docs/verification.md#other-checks">тестов XCTest пройдено ↗</a></div>
+<div><strong>12 / 12</strong><a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/v1.4.0/docs/verification.md#transits-and-eclipses">совпадений с расчётом Skyfield¹ ↗</a></div>
+<details><summary>О сборке 1.4.0</summary>
+<p>В сборке 21 проверил 30 кадров на двух языках при двух размерах окна. ORBIT сохраняет место наблюдения только с вашего согласия и только на этом Mac.</p><p>Исходники приложения закрыты. У сборки подпись ad hoc, без нотаризации Apple. macOS может заблокировать запуск. Оставьте защиту системы включённой. <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/v1.4.0/docs/verification.md">Отчёт о проверке</a></p></details>
 </div>
 <p class="method">¹ Для Шамони я повторил расчёт в Skyfield с эфемеридами JPL DE421 на выборке CelesTrak Active. По всем 12 пролётам расхождение во времени середины составило не более 0,1 секунды. Это сравнение двух моделей.</p>
 </section>
@@ -216,9 +216,9 @@
 <article><div class="tag">Оценка агентов</div><h3>Agent Reliability Lab</h3><p>Сравни двух вымышленных агентов по всем задачам, затем оставь только общие. Лидер поменяется, хотя результаты отдельных прогонов останутся прежними.</p><div class="links"><a href="../showcase/agent-lab/?lang=ru">Открыть пример →</a><a href="https://github.com/artemoffM8/automation-portfolio/blob/main/showcase/agent-lab/README.ru.md">Разбор на GitHub</a></div></article>
 <article><div class="tag">Проверка данных</div><h3>JARVIS</h3><p>Типографии нужно посчитать открытки. Выбери, какие заказы учитывать, и посмотри, почему при повторе номера заказа нужно остановить подготовку черновика.</p><div class="links"><a href="../showcase/jarvis/?lang=ru&amp;case=ambiguous">Открыть пример →</a><a href="https://github.com/artemoffM8/automation-portfolio/blob/main/showcase/jarvis/README.ru.md">Разбор на GitHub</a></div></article>
 </div></section>
-<aside class="links more"><a href="artemoffM8-Resume.pdf?v=orbit130">Резюме · PDF на английском ↓</a><a href="https://github.com/artemoffM8">GitHub ↗</a><a href="../?lang=ru">Шесть демо автоматизации →</a></aside>
+<aside class="links more"><a href="artemoffM8-Resume.pdf?v=orbit140-21">Резюме · EN PDF ↓</a><a href="https://github.com/artemoffM8">GitHub ↗</a><a href="../?lang=ru">Шесть демо автоматизации →</a></aside>
 </main>
 <footer id="contact"><div><h3>Связь по проектам</h3>
-<p>Для личного сообщения используй площадку, где мы познакомились. Вопросы на GitHub видны всем. Не прикладывай личные данные, пароли и файлы заказчиков.</p></div>
+<p>Если мы познакомились на бирже, напиши мне там в личные сообщения для оценки заказа. Укажи форматы файлов, число строк и нужный результат. Вопросы на GitHub видны всем. Не прикладывай личные данные, пароли и файлы заказчиков.</p></div>
 <a class="button" href="https://github.com/artemoffM8/automation-portfolio/issues/new">Задать публичный вопрос ↗</a></footer>
 </body></html>
